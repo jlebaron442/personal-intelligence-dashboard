@@ -3623,7 +3623,9 @@
     "source": "MD+DI",
     "dateAdded": "2026-11-25",
     "status": "skipped",
-    "decided": "2026-11-25"
+    "decided": "2026-11-25",
+    "summary": "",
+    "image": ""
   },
   {
     "title": "Trump Admin Freezes Medicare DMEPOS Enrollment Over Fraud - Medical Device and Diagnostic industry",
@@ -5073,6 +5075,33 @@
     "summary": "The post Moving to Norway from Outside the EU/EEA appeared first on Life in Norway .",
     "image": "",
     "dateAdded": "2026-11-27",
+    "status": "new"
+  },
+  {
+    "title": "Intuitive Surgical's da Vinci 5 Launch Is Going Strong",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNHZpTEEyaUt6bXc1SkM3dlQ0V0RGaDZHM1gwWnJKay1vc3VYWThFMkJiY1dlekN2cnEwaU54TmNFUWpkSV9TaXVHTTRPSjNWR1Mybkl3Z1JGTnZDd3A1WmQwR2dxaWloRTRONTZ2M1dPMGl1SVE0ZkVkTmJnLVo0bS1CTzREb2ZsVi05SFk1RGRGZw?oc=5",
+    "source": "MD+DI",
+    "summary": "",
+    "image": "",
+    "dateAdded": "2026-11-28",
+    "status": "new"
+  },
+  {
+    "title": "GTA: Grand Three Assumptions",
+    "url": "https://www.eetimes.com/gta-grand-three-assumptions/",
+    "source": "EE Times",
+    "summary": "GTA 6 broke sales records, but consoles running it rest on assumptions that failed: cheaper hardware, commodity memory, frozen platforms. The post GTA: Grand Three Assumptions appeared first on EE Times .",
+    "image": "https://www.eetimes.com/wp-content/uploads/XBOX_Game-Console_Source_mika-baumeister-unsplash-1.jpg",
+    "dateAdded": "2026-11-28",
+    "status": "new"
+  },
+  {
+    "title": "Norway\u2019s Norse Atlantic Airways Goes Bankrupt, Cancels All Flights",
+    "url": "https://www.lifeinnorway.net/norse-atlantic-airways-goes-bankrupt/",
+    "source": "Life in Norway",
+    "summary": "The post Norway\u2019s Norse Atlantic Airways Goes Bankrupt, Cancels All Flights appeared first on Life in Norway .",
+    "image": "",
+    "dateAdded": "2026-11-28",
     "status": "new"
   }
 ]
