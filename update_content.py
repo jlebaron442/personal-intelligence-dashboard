@@ -131,13 +131,15 @@ content = json.load(open(CONTENT))
 content_urls = {c["url"] for c in content}
 added = 0
 for i in items:
-  if i["status"] in ("kept", "featured") and i["url"] not in content_urls:
-        content.append({"title": i["title"], "summary": "", "source": i["source"],
-                "author": "", "image": "", "url": i["url"],
-                "category": CATEGORY.get(i["source"], ""),
-                "type": "Curated Link",
-                "featured": i["status"] == "featured",
-                "readTime": "", "dateAdded": today})
+  if i["status"] in ("kept", "featured") and i["url"] not in 
+content_urls:
+        content.append({
+            "title": i["title"], "summary": "", "source": i["source"],
+            "author": "", "image": "", "url": i["url"],
+            "category": CATEGORY.get(i["source"], ""),
+            "type": "Curated Link",
+            "featured": i["status"] == "featured",
+            "readTime": "", "dateAdded": today})
         content_urls.add(i["url"])
         added += 1
 filled = 0
