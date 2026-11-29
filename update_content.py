@@ -77,7 +77,8 @@ for i in items:
 # 2. Apply decisions (tolerates several pastes in one file)
 dec = {}
 if os.path.exists(DECISIONS):
-    dec = dict(re.findall(r'"([^"]+)"\s*:\s*"(kept|skipped)"', open(DECISIONS).read()))
+    dec = dict(re.findall(r'"([^"]+)"\s*:\s*"(kept|skipped|featured)"',open(DECISIONS).read()
+))
 print(len(dec), "decisions read")
 for i in items:
     choice = dec.get(i["url"])
@@ -130,7 +131,7 @@ content = json.load(open(CONTENT))
 content_urls = {c["url"] for c in content}
 added = 0
 for i in items:
-    if i["status"] == "kept" and i["url"] not in content_urls:
+  if i["status"] in ("kept", "featured") and i["url"] not in content_urls:
         content.append({"title": i["title"], "summary": "", "source": i["source"],
                         "author": "", "image": "", "url": i["url"],
                         "category": CATEGORY.get(i["source"], ""), "type": "Curated Link",
