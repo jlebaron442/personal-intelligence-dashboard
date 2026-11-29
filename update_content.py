@@ -131,8 +131,7 @@ content = json.load(open(CONTENT))
 content_urls = {c["url"] for c in content}
 added = 0
 for i in items:
-  if i["status"] in ("kept", "featured") and i["url"] not in 
-content_urls:
+  if i["status"] in ("kept", "featured") and i["url"] not in content_urls:
         content.append({
             "title": i["title"], "summary": "", "source": i["source"],
             "author": "", "image": "", "url": i["url"],
