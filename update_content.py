@@ -81,7 +81,7 @@ if os.path.exists(DECISIONS):
 print(len(dec), "decisions read")
 for i in items:
     choice = dec.get(i["url"])
-    if choice and i["status"] == "new":
+    if choice:
         i["status"] = choice
         i["decided"] = today
 
