@@ -77,10 +77,11 @@ list.addEventListener("click", e => {
   const card = e.target.closest(".item");
   if (!card || e.target.tagName !== "BUTTON") return;
   const url = decodeURIComponent(card.dataset.url);
-  const choice =
+const choice =
   e.target.classList.contains("keep") ? "kept" :
   e.target.classList.contains("feature") ? "featured" :
-  "skipped";
+  e.target.classList.contains("skip") ? "skipped" :
+  null;
   decisions[url] = decisions[url] === choice ? undefined : choice;
   if (!decisions[url]) delete decisions[url];
   render();
