@@ -8,6 +8,7 @@
     "url": "https://nautil.us/the-resulting-fallacy-is-ruining-your-decisions-236901",
     "category": "Mental Models",
     "type": "Featured",
+    
     "readTime": "8 min",
     "dateAdded": "2026-11-23"
   },
@@ -1791,7 +1792,7 @@
     "url": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something",
     "category": "Norway & Ideas",
     "type": "Curated Link",
-    "featured": false,
+    "featured": true,
     "readTime": "",
     "dateAdded": "2026-11-30"
   },
