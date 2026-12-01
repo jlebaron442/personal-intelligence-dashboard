@@ -141,6 +141,11 @@ for i in items:
             "readTime": "", "dateAdded": today})
         content_urls.add(i["url"])
         added += 1
+# Newest featured pick becomes the only hero
+picks = [i["url"] for i in items if i["status"] == "featured" and i.get("decided") == today]
+if picks:
+    for c in content:
+        c["featured"] = c["url"] == picks[-1]
 filled = 0
 for c in content:
     cand = by_url.get(c["url"])
