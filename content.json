@@ -22,7 +22,8 @@
     "category": "Mental Models",
     "type": "Insight",
     "readTime": "5 min",
-    "dateAdded": "2026-11-23"
+    "dateAdded": "2026-11-23",
+    "featured": false
   },
   {
     "title": "The Conversation Pattern That Predicts Divorce",
@@ -34,7 +35,8 @@
     "category": "Family",
     "type": "Essay",
     "readTime": "7 min",
-    "dateAdded": "2026-11-23"
+    "dateAdded": "2026-11-23",
+    "featured": false
   },
   {
     "title": "Why Great Engineers Need Strategy Skills",
@@ -46,7 +48,8 @@
     "category": "Strategy",
     "type": "Essay",
     "readTime": "9 min",
-    "dateAdded": "2026-11-23"
+    "dateAdded": "2026-11-23",
+    "featured": false
   },
   {
     "title": "The Future of Medical Device Development",
@@ -58,7 +61,8 @@
     "category": "Engineering",
     "type": "Curated Link",
     "readTime": "6 min",
-    "dateAdded": "2026-11-23"
+    "dateAdded": "2026-11-23",
+    "featured": false
   },
   {
     "title": "Winter Light in Bergen",
@@ -70,7 +74,8 @@
     "category": "Norway & Ideas",
     "type": "Essay",
     "readTime": "4 min",
-    "dateAdded": "2026-11-23"
+    "dateAdded": "2026-11-23",
+    "featured": false
   },
   {
     "title": "[Outliers] K.C. Irving: Competing with Giants",
@@ -83,7 +88,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "The Science of Doing Your Best Work | Steven Kotler",
@@ -96,7 +102,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Ryan Serhant: How to Get People to Say Yes",
@@ -109,7 +116,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Tobi L\u00fctke: AI Agents, Better Decisions, and the Future of Work",
@@ -122,7 +130,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Roblox CEO David Baszucki: How to Make Better Decisions by Fixing Yourself First",
@@ -135,7 +144,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "The Mindset Behind Building a Great Little Business | Brad Jacobs",
@@ -148,7 +158,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "[Outliers] John D. Rockefeller: The Principles Behind The Greatest Fortune in History",
@@ -161,7 +172,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "The Best Summary of Atlas Shrugged",
@@ -174,7 +186,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "The Mindset That Unlocks Your Full Potential | Dr. Gio Valiante",
@@ -187,7 +200,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Mental Models That Change How You Think | Bill Gurley",
@@ -200,7 +214,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Proven, Better, New: Mark Pincus on the Rules of Innovation",
@@ -213,7 +228,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Winston Weinberg: Speed, Stress, and Better Decisions",
@@ -226,7 +242,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "After the Holiday Blowup: How Couples Repair Without Reliving the Fight",
@@ -239,7 +256,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "How to Have a Healthy Relationship, One Habit at a Time",
@@ -252,7 +270,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "What Happens When Elders Share Their Stories",
@@ -265,7 +284,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "How Becoming a Parent Can Change Your Memories of Your Own Parents",
@@ -278,7 +298,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Most Teens Care, So Why Don\u2019t They Always Help?",
@@ -291,7 +312,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "The Surprising Connection Between Grief and Gratitude",
@@ -304,7 +326,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "How Couples Create Their Own Unique Microcultures",
@@ -317,7 +340,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Are You Making This Common Mistake With Grief?",
@@ -330,7 +354,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Four Practices to Help You Feel More Engaged at Work",
@@ -343,7 +368,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "How Young People Are Researching Issues That Matter to Them",
@@ -356,7 +382,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "How Do You Raise Kids to Be Emotionally Mature?",
@@ -369,7 +396,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "What My Son Is Learning From Artificial Intelligence",
@@ -382,7 +410,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "How Artificial Intelligence Can Help With Critical Thinking",
@@ -395,7 +424,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "For How Long Do You Need to Meditate?",
@@ -408,7 +438,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "How to Build a Habit by Starting Ridiculously Small",
@@ -421,7 +452,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Can Consciousness Exist Without a Body?",
@@ -434,7 +466,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "What Does Gen Z Think About Political Polarization?",
@@ -447,7 +480,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "What is the agentic factory? An update to the machinery of transformation for financial-services businesses",
@@ -460,7 +494,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "The unit of activation: How industrial companies can make AI work",
@@ -473,7 +508,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Is Japan due for a business reset?",
@@ -486,7 +522,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "The new consolidation: M&A shifts in European consumer tech and media",
@@ -499,7 +536,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Physical AI is breaking out of the box",
@@ -512,7 +550,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "A bold vision for Belgium",
@@ -525,7 +564,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Author Talks: Defining customer needs locally to create global value",
@@ -538,7 +578,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Technology\u2019s next frontier",
@@ -551,7 +592,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Always orbiting: How consumers plan travel experiences now",
@@ -564,7 +606,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Beyond delivery: The human and economic toll of preeclampsia in the US",
@@ -577,7 +620,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Assessing the growth trajectory of Finland\u2019s largest companies",
@@ -590,7 +634,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Why a Computer Scientist Thinks Superintelligence Won\u2019t Happen",
@@ -603,7 +648,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Build a Personal Brand to Help Employers Find You",
@@ -616,7 +662,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Understand How Satellite Links Shape IoT Device Design and Testing",
@@ -629,7 +676,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Can Robots Bring Stroke Surgery to Remote Hospitals?",
@@ -642,7 +690,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Catch Electronics Shock and Drop Failures Before Hardware Is Built",
@@ -655,7 +704,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Use Your Year-End Review to Reach for a Promotion",
@@ -668,7 +718,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "How AI Will Change Chip Design",
@@ -681,7 +732,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Vehicle-to-Grid: Great Idea or Unrealistic Dream? (Part 2)",
@@ -694,7 +746,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Vehicle-to-Grid: Great Idea or Unrealistic Dream?",
@@ -707,7 +760,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Is mental illness universal?",
@@ -720,7 +774,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Dreams of birds",
@@ -733,7 +788,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "The horse made the state",
@@ -746,7 +802,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Why anything exists",
@@ -759,7 +816,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Learning to leave",
@@ -772,7 +830,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "After Ma and Pa",
@@ -785,7 +844,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "The power of group thought",
@@ -798,7 +858,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "How to help someone whose thinking seems delusional",
@@ -811,7 +872,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "How to break a bad habit",
@@ -824,7 +886,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "How to take notes that actually help you learn",
@@ -837,7 +900,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Who am I if I don\u2019t run?",
@@ -850,7 +914,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "What Will You Stop Doing Under Your New Strategy?",
@@ -863,7 +928,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "The Subtle Marketing Tactics That Shape What We Buy",
@@ -876,7 +942,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Who Can Say No to the Founder? A Strong Second-in-Command.",
@@ -889,7 +956,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "We\u2019re Seeing the Costs of Moving Fast",
@@ -902,7 +970,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "How the Best Leaders Develop an Enterprise Mindset",
@@ -915,7 +984,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "The Case for \u201cSmall AI\u201d",
@@ -928,7 +998,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Our Favorite Management Tips on Managing Change Fatigue",
@@ -941,7 +1012,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Why Tariffs Aren\u2019t Bringing Factories Back to the U.S.",
@@ -954,7 +1026,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Is Your Company Ready for Decentralization?",
@@ -967,7 +1040,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Who Will Make a Great Leader? There\u2019s a Test for That.",
@@ -980,7 +1054,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Leaders Shouldn\u2019t Underestimate Time-Based Rewards",
@@ -993,7 +1068,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Research: The Risks of Rewarding Top Employees with Better Schedules",
@@ -1006,7 +1082,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "The HBR Guide to Killing Projects\u00a0",
@@ -1019,7 +1096,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "What Customers Really Value\u2014and Why Leaders Keep Getting It Wrong",
@@ -1032,7 +1110,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "How Consumer and Retail Leaders Can Close the Transformation Value Gap",
@@ -1045,7 +1124,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "To Land a C-Suite Job, Craft Your Career Story",
@@ -1058,7 +1138,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "The Risks of Decentralizing Your Organization",
@@ -1071,7 +1152,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "The Topics We Avoid at Work\u2014and How to Start Talking About Them",
@@ -1084,7 +1166,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "When Cardiac Care Comes Closer by Bringing Clinical Decisions Within Reach",
@@ -1097,7 +1180,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "The \u201cHuman-in-the-Loop\u201d Fallacy",
@@ -1110,7 +1194,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Build the Mindset That Keeps Your Team Moving Forward",
@@ -1123,7 +1208,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Building a Winning Organization",
@@ -1136,7 +1222,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Empower Your Most Curious Employees to Drive Your Digital Transformation",
@@ -1149,7 +1236,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Staying Principled in a Time of Uncertainty",
@@ -1162,7 +1250,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "The C-Suite Behaviors That Stall AI Transformations",
@@ -1175,7 +1264,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Leaders Need to Grapple with Employee Ambivalence on AI",
@@ -1188,7 +1278,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Lessons from UPS\u2019s Transformation",
@@ -1201,7 +1292,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Leaders Must Speak Honestly About Aging at Work",
@@ -1214,7 +1306,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "When You Feel Envy, Turn It Into Something Productive",
@@ -1227,7 +1320,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Four Habits of Tech-Savvy Leaders",
@@ -1240,7 +1334,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "The Trouble With Continuous Personal Growth",
@@ -1253,7 +1348,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "What Interruptions Say About Your Organizational Culture",
@@ -1266,7 +1362,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Why Every High-Performing Leader Needs a Pacer",
@@ -1279,7 +1376,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "The Real Reasons Why Digital Projects Fail",
@@ -1292,7 +1390,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "The Top Medical Device Companies of 2025 - Medical Device and Diagnostic industry",
@@ -1305,7 +1404,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "57% of U.S. Adults Own Wearables, Survey Finds - Medical Device and Diagnostic industry",
@@ -1318,7 +1418,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "FDA Green-Lights Next Phase of Carmat's Artificial Heart Study - Medical Device and Diagnostic industry",
@@ -1331,7 +1432,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Proven Strategies From Successful Medtech CEOs to Beat the 75% Startup Failure Rate - Medical Device and Diagnostic industry",
@@ -1344,7 +1446,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "How Is FDA Regulating AI Medical Devices in 2026? - Medical Device and Diagnostic industry",
@@ -1357,7 +1460,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "What Types of Biocompatibility Testing Do You Need to Perform? - Medical Device and Diagnostic industry",
@@ -1370,7 +1474,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "A Complete Guide to Medical Device Design and Development - Medical Device and Diagnostic industry",
@@ -1383,7 +1488,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "About MD+DI - Medical Device and Diagnostic industry",
@@ -1396,7 +1502,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Abbott Faces Warning Letter Over Freestyle Libre CGM Devices - Medical Device and Diagnostic industry",
@@ -1409,7 +1516,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "A Practical Guide to ISO 10993: Part 1\u2014Introduction to the Standards - Medical Device and Diagnostic industry",
@@ -1422,7 +1530,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Oura Ring 5: 40% Smaller with AI Health Features - Medical Device and Diagnostic industry",
@@ -1435,7 +1544,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Cortisol Monitoring: Why It's Harder Than Glucose - Medical Device and Diagnostic industry",
@@ -1448,7 +1558,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "The Seven Most Important Medtech Clusters in Europe - Medical Device and Diagnostic industry",
@@ -1461,7 +1572,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "FDA\u2019s New Rules for Wearables - Medical Device and Diagnostic industry",
@@ -1474,7 +1586,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "2040s: The Singularity - Medical Device and Diagnostic industry",
@@ -1487,7 +1600,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "The Number Every Hardware Founder Gets Wrong on Their First Call - Medical Device and Diagnostic industry",
@@ -1500,7 +1614,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Norway Delays New Tourist Guide Rules For Svalbard",
@@ -1513,7 +1628,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "How to Get Norwegian Citizenship",
@@ -1526,7 +1642,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "How to Get Permanent Residence in Norway",
@@ -1539,7 +1656,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Julebrus: Norway\u2019s Christmas Soda Obsession",
@@ -1552,7 +1670,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Is April Too Early For A Norwegian Fjords Cruise?",
@@ -1565,7 +1684,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Fram: The Norwegian Ship Designed To Get Trapped In Ice",
@@ -1578,7 +1698,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Join Me on a Northern Lights Cruise to Norway in 2027",
@@ -1591,7 +1712,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-25",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Bing Gordon: Learning From Bezos, Jobs, and Spielberg\u00a0",
@@ -1604,7 +1726,8 @@
     "type": "Curated Link",
     "readTime": "",
     "dateAdded": "2026-11-29",
-    "checked": true
+    "checked": true,
+    "featured": false
   },
   {
     "title": "Bluetooth Trends in Smartphones & Medical Device Software Implications - Medical Device and Diagnostic industry",
@@ -1792,7 +1915,7 @@
     "url": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something",
     "category": "Norway & Ideas",
     "type": "Curated Link",
-    "featured": true,
+    "featured": false,
     "readTime": "",
     "dateAdded": "2026-11-30"
   },
@@ -1913,6 +2036,74 @@
     "author": "",
     "image": "https://www.lifeinnorway.net/wp-content/uploads/2026/11/orca-in-arctic-norway-fjord.jpg",
     "url": "https://www.lifeinnorway.net/whale-watching-boom/",
+    "category": "Norway & Ideas",
+    "type": "Curated Link",
+    "featured": false,
+    "readTime": "",
+    "dateAdded": "2026-12-01",
+    "checked": true
+  },
+  {
+    "title": "The Ripple Effects of Gratitude",
+    "summary": "Gratitude can catalyze a healthy workplace culture\u2014but only if employees have the time and space to notice it.",
+    "source": "HBR",
+    "author": "",
+    "image": "",
+    "url": "/2026/12/the-ripple-effects-of-gratitude",
+    "category": "Strategy",
+    "type": "Curated Link",
+    "featured": false,
+    "readTime": "",
+    "dateAdded": "2026-12-01",
+    "checked": true
+  },
+  {
+    "title": "Hierarchies Aren\u2019t Bad. Most Just Need Fixing.",
+    "summary": "A conversation with professor of organizational behavior Nir Halevy on the structures, systems, and culture that help businesses thrive.",
+    "source": "HBR",
+    "author": "",
+    "image": "",
+    "url": "/podcast/2026/12/hierarchies-arent-bad-most-just-need-fixing",
+    "category": "Strategy",
+    "type": "Curated Link",
+    "featured": false,
+    "readTime": "",
+    "dateAdded": "2026-12-01",
+    "checked": true
+  },
+  {
+    "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
+    "summary": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous: the Erector\u2026",
+    "source": "IEEE Spectrum",
+    "author": "",
+    "image": "https://spectrum.ieee.org/media-library/black-and-white-photo-of-an-older-white-man-in-a-suit-and-bowtie-posing-with-3-erector-set-structures.jpg?id=68804441&width=980",
+    "url": "https://spectrum.ieee.org/erector-set-inventor",
+    "category": "Engineering",
+    "type": "Curated Link",
+    "featured": true,
+    "readTime": "",
+    "dateAdded": "2026-12-01"
+  },
+  {
+    "title": "How to appreciate the night sky",
+    "summary": "Don\u2019t overlook this ageless source of wonder: wherever you live, an astronomer\u2019s tips can help you soak it all in - by Peter Allan Read on Psyche",
+    "source": "Psyche",
+    "author": "",
+    "image": "https://images.aeonmedia.co/images/6c96d9e4-85c2-48c6-b280-70e3c58ffb27/nathan-jennings-cgrnilod0eu-unsplash.jpg?top=100&left=0&cropWidth=1920&cropHeight=1080&width=1200&quality=75&format=auto",
+    "url": "https://psyche.co/guides/how-to-appreciate-the-night-sky",
+    "category": "Mental Models",
+    "type": "Curated Link",
+    "featured": false,
+    "readTime": "",
+    "dateAdded": "2026-12-01"
+  },
+  {
+    "title": "Ski Wax Explained: Why Is It So Complicated?",
+    "summary": "The post Ski Wax Explained: Why Is It So Complicated? appeared first on Life in Norway .",
+    "source": "Life in Norway",
+    "author": "",
+    "image": "https://www.lifeinnorway.net/wp-content/uploads/2026/08/cross-country-skier-from-above.jpg",
+    "url": "https://www.lifeinnorway.net/ski-wax/",
     "category": "Norway & Ideas",
     "type": "Curated Link",
     "featured": false,
