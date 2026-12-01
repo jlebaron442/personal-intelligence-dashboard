@@ -101,6 +101,42 @@ copy.addEventListener("click", () => {
   copy.textContent = "Copied ✓";
   setTimeout(() => copy.textContent = "Copy decisions", 2000);
 });
+const REPO = "jlebaron442/personal-intelligence-dashboard";
+
+save.addEventListener("click", async () => {
+  if (!Object.keys(decisions).length) return;
+  let token = localStorage.getItem("ghToken");
+  if (!token) {
+    token = (prompt("Paste your GitHub token (saved in this browser only):") || "").trim();
+    if (!token) return;
+    localStorage.setItem("ghToken", token);
+  }
+  save.textContent = "Saving…";
+  const api = `https://api.github.com/repos/${REPO}/contents/decisions.json`;
+  const headers = { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" };
+  try {
+    const cur = await fetch(api + "?ref=main", { headers, cache: "no-store" });
+    if (cur.status === 401) { localStorage.removeItem("ghToken"); throw new Error("token rejected"); }
+    let sha, existing = {};
+    if (cur.ok) {
+      const j = await cur.json();
+      sha = j.sha;
+      try { existing = JSON.parse(decodeURIComponent(escape(atob(j.content.replace(/\n/g, ""))))); } catch {}
+    }
+    const merged = { ...existing, ...decisions };
+    const content = btoa(unescape(encodeURIComponent(JSON.stringify(merged, null, 2))));
+    const res = await fetch(api, { method: "PUT", headers,
+      body: JSON.stringify({ message: "Review decisions", content, sha }) });
+    if (!res.ok) throw new Error((await res.json()).message);
+    all = all.filter(i => !decisions[i.url]);
+    for (const u in decisions) delete decisions[u];
+    render();
+    save.textContent = "Saved ✓";
+  } catch (err) {
+    save.textContent = "Save failed: " + err.message;
+  }
+  setTimeout(() => save.textContent = "Save to GitHub", 4000);
+});
 </script>
 </body>
 </html>
