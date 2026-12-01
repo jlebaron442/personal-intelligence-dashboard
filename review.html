@@ -11,8 +11,8 @@ body{
   background-size:cover; background-position:center; background-attachment:fixed;
   margin:40px; font-family:'Satoshi',sans-serif; color:#222;
 }
-h1{ color:white; font-size:2.4rem; margin-bottom:5px; }
-.bar{ color:white; margin-bottom:20px; display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+h1{ color:#1f2a33; font-size:2.4rem; margin-bottom:5px; }
+.bar{ color:#1f2a33; margin-bottom:20px; display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
 select,button{ font-family:inherit; font-size:1rem; padding:6px 12px; border-radius:8px; border:none; cursor:pointer; }
 .item{
   background:rgba(255,255,255,0.6); backdrop-filter:blur(4px);
@@ -60,7 +60,7 @@ function render() {
   const f = source.value;
   const shown = all.filter(i => !f || i.source === f);
   count.textContent = `${shown.length} to review · ${Object.keys(decisions).length} decided`;
-  list.innerHTML = shown.map((i, n) => `
+  list.innerHTML = shown.map(i => `
     <div class="item ${decisions[i.url] || ""}" data-url="${encodeURIComponent(i.url)}">
       <div>
         <a href="${i.url}" target="_blank">${i.title}</a><br>
@@ -78,11 +78,13 @@ list.addEventListener("click", e => {
   const card = e.target.closest(".item");
   if (!card || e.target.tagName !== "BUTTON") return;
   const url = decodeURIComponent(card.dataset.url);
-const choice =
-  e.target.classList.contains("keep") ? "kept" :
-  e.target.classList.contains("feature") ? "featured" :
-  e.target.classList.contains("skip") ? "skipped" :
-  null;
+  const choice =
+    e.target.classList.contains("keep") ? "kept" :
+    e.target.classList.contains("feature") ? "featured" :
+    "skipped";
+  // Only one hero: a new Feature turns the previous one back into Keep
+  if (choice === "featured")
+    for (const u in decisions) if (decisions[u] === "featured") decisions[u] = "kept";
   decisions[url] = decisions[url] === choice ? undefined : choice;
   if (!decisions[url]) delete decisions[url];
   render();
