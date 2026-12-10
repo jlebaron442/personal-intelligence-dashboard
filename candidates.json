@@ -6442,7 +6442,8 @@
     "summary": "After years of growth, the cement, concrete, and aggregates industry faces a shift away from clinker that could change where value is created, how portfolios are built, and how operations are run.",
     "image": "",
     "dateAdded": "2026-12-07",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "The new CPG growth equation: Global scale, local relevance",
@@ -6451,7 +6452,8 @@
     "summary": "As discovery moves from the shelf to social feeds and AI platforms, local brands are outcompeting global CPG companies on relevance. Learning from three types of local winners, and from one global CEO's perspective,\u2026",
     "image": "",
     "dateAdded": "2026-12-07",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "Fit for the race: The anatomy of an AI-native organization",
@@ -6460,7 +6462,8 @@
     "summary": "The structure of AI-native companies provides established organizations with valuable insights as they rethink their operating models for an agentic future.",
     "image": "",
     "dateAdded": "2026-12-07",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "Where trailblazer meets tradition: Figen Ulgen at Daiichi Life Group",
@@ -6469,7 +6472,8 @@
     "summary": "Daiichi\u2019s group chief data and AI officer talks about trading speed for stewardship, protecting lifetime employment in the age of AI, and why success by 2030 means no one will notice the AI at all.",
     "image": "",
     "dateAdded": "2026-12-07",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff",
@@ -6478,7 +6482,8 @@
     "summary": "Signal and power integrity problems are expensive when they surface after fabrication, and they often trace back to setup errors, unenforced constraints, or analysis done too late. This design guide presents a\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/425.jpg",
     "dateAdded": "2026-12-07",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "Opto-TRIAC Operation and Design Guide",
@@ -6487,7 +6492,8 @@
     "summary": "Optocouplers using a photosensitive TRIAC as the output device are popularly known as \u2018phototriacs\u2019 or \u2018opto-triacs\u2019. They are commonly used as an isolated AC solid-state switch in applications required to control\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/Aufmacher_ANO016_420x230.jpg",
     "dateAdded": "2026-12-07",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "2027 Semiconductor Predictions: Complexity, AI, and Human Ingenuity",
@@ -6496,7 +6502,8 @@
     "summary": "Explore five semiconductor predictions for 2027, as Arteris CEO Charles Janac examines AI economics, chiplets, data movement, security and human ingenuity. The post 2027 Semiconductor Predictions: Complexity, AI, and\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/arteris_pc_600x340_thumbnail.jpg",
     "dateAdded": "2026-12-07",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "More Power, Less Current: Why Automakers Are Exploring 48V Architectures",
@@ -6505,7 +6512,8 @@
     "summary": "Automakers are testing 48V systems to cut current, wiring weight, and losses while keeping 12V for smaller loads. The post More Power, Less Current: Why Automakers Are Exploring 48V Architectures appeared first on EE\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/6062074720737236475.jpg",
     "dateAdded": "2026-12-07",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "Why SK Hynix Shelved Plan to Build NAND Fab in New York",
@@ -6514,7 +6522,8 @@
     "summary": "Memory market dynamics and geopolitics seem to have played a vital role in the cancellation of a $45 billion memory fab project. The post Why SK Hynix Shelved Plan to Build NAND Fab in New York appeared first on EE\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/SK-hynix-buildings.jpg",
     "dateAdded": "2026-12-07",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "The roots weaver",
@@ -6523,7 +6532,8 @@
     "summary": "Ordinary blades of grass are transformed into works of art in the patient and skilled hands of this Indigenous artist - by Aeon Video Watch on Aeon",
     "image": "https://images.aeonmedia.co/images/2ed816b8-087e-4c3c-ab9d-337b893aca8d/the-roots-weaver-landscape-1.jpg?width=1200&quality=75&format=auto",
     "dateAdded": "2026-12-07",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "Permission to belong",
@@ -6532,7 +6542,8 @@
     "summary": "From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states. Who should get to decide? - by Ambihai Akilan Read on Aeon",
     "image": "https://images.aeonmedia.co/images/ef6b054d-0058-4b98-81b8-073a1c2a5a2e/essay-panos_00236737.jpg?width=1200&quality=75&format=auto",
     "dateAdded": "2026-12-07",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-10"
   },
   {
     "title": "The neuroscience of how gaslighting makes you doubt your own mind",
@@ -6541,7 +6552,8 @@
     "summary": "Freudian theories are rich but unscientific. A new explanation hints at a way for victims to recover their sense of reality - by Willis Klein Read on Psyche",
     "image": "https://images.aeonmedia.co/images/5c0e5a98-ef85-4e1b-b66a-93ade11ff056/sz-alamy-hcd82w.jpg?top=109&left=0&cropWidth=2080&cropHeight=1170&width=1200&quality=75&format=auto",
     "dateAdded": "2026-12-07",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-10"
   },
   {
     "title": "Why Financial Infidelity Goes Unnoticed in Therapy",
@@ -6550,7 +6562,8 @@
     "summary": "Learn why financial infidelity often goes unnoticed in couples therapy, how it impacts relationships, and what therapists can do to identify and address it. The post Why Financial Infidelity Goes Unnoticed in Therapy\u2026",
     "image": "",
     "dateAdded": "2026-12-08",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "How to Cultivate Self-Worth and Secure-ish Attachment",
@@ -6559,7 +6572,8 @@
     "summary": "Why do some people feel unworthy of their successes in life and in love? It may surprise you, but even the most accomplished among us can walk around with low self-esteem, feeling like imposters and questioning our\u2026",
     "image": "",
     "dateAdded": "2026-12-08",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-10"
   },
   {
     "title": "What Made Warren Buffett a Trusted Leader",
@@ -6568,7 +6582,8 @@
     "summary": "His simple tennis metaphor provides a lasting lesson in how CEOs earn credibility through choices that rarely make headlines.",
     "image": "",
     "dateAdded": "2026-12-08",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-10"
   },
   {
     "title": "Graduating AI Agents: The Data Access Question Every Leader Needs to Answer First",
@@ -6577,7 +6592,8 @@
     "summary": "Sponsor Content Webinar from AWS and Cyera.",
     "image": "",
     "dateAdded": "2026-12-08",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "Use Game Theory to Anticipate Your Competitor\u2019s Next Move",
@@ -6586,7 +6602,8 @@
     "summary": "The method can help business leaders think several steps ahead and make smarter strategic decisions.",
     "image": "",
     "dateAdded": "2026-12-08",
-    "status": "new"
+    "status": "featured",
+    "decided": "2026-12-10"
   },
   {
     "title": "The \u201cInvisible Anxiety\u201d Fueling Remote Employees\u2019 Communication",
@@ -6595,7 +6612,8 @@
     "summary": "Leaders need to understand why their remote team members are often more responsive\u2014and more exhausted.",
     "image": "",
     "dateAdded": "2026-12-08",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "Help Your Employees Reclaim Focus",
@@ -6604,7 +6622,8 @@
     "summary": "New research quantifies how frequently workers shift between tasks\u2014and the toll of this constant switching.",
     "image": "",
     "dateAdded": "2026-12-08",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "What Every Board Needs to Know About Quantum Computing",
@@ -6613,7 +6632,8 @@
     "summary": "And the decisions leaders can start making today.",
     "image": "",
     "dateAdded": "2026-12-08",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "Why Skills Determine Who Controls AI in Financial Services",
@@ -6622,7 +6642,8 @@
     "summary": "Sponsor Content from AWS and Moody\u2019s.",
     "image": "",
     "dateAdded": "2026-12-08",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "Mastering the high-stakes art of pharma production ramp-ups",
@@ -6631,7 +6652,8 @@
     "summary": "As a historic wave of investment brings new manufacturing facilities online, pharma companies can maximize the value of their capital expenditure through ramp-up excellence.",
     "image": "",
     "dateAdded": "2026-12-08",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "\u2018Guardrails before scale\u2019 key to speed in agentic software development",
@@ -6640,7 +6662,8 @@
     "summary": "Sonatype CEO Bhagwat Swaroop makes a case for redesigning software development around continuous verification, developer-native governance, and machine-speed guardrails.",
     "image": "",
     "dateAdded": "2026-12-08",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "2026: The year in charts",
@@ -6649,7 +6672,8 @@
     "summary": "Here\u2019s a look back at some of our favorite data visualizations from the year.",
     "image": "",
     "dateAdded": "2026-12-08",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "2026: Overall top ten insights",
@@ -6658,7 +6682,8 @@
     "summary": "McKinsey\u2019s most-read insights of 2026 reveal where AI creates real value\u2014and how leadership adapted to make it happen.",
     "image": "",
     "dateAdded": "2026-12-08",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "Meet the Winners of the IEEE GenAI for Good Challenge",
@@ -6667,7 +6692,8 @@
     "summary": "People are using generative AI to help them write messages, look up answers, and collect data. But can the technology help address some of the world\u2019s problems ? That\u2019s a question the 2026 GenAI for Good Challenge\u2026",
     "image": "https://spectrum.ieee.org/media-library/a-group-of-businesspeople-posing-with-trophies-from-the-gen-ai-for-good-challenge.jpg?id=68854298&width=980",
     "dateAdded": "2026-12-08",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "Ahead of His Time",
@@ -6676,7 +6702,8 @@
     "summary": "",
     "image": "",
     "dateAdded": "2026-12-08",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026",
@@ -6685,7 +6712,8 @@
     "summary": "See how ADI tackles AI data center power limits with efficient, dense, low-noise Silent Switcher and \u00b5Module designs. The post Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026 appeared\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/AdobeStock_2148273423-e1796675408704.jpeg",
     "dateAdded": "2026-12-08",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "Silicon 100: 20 AI Accelerator Startups to Watch in 2027",
@@ -6694,7 +6722,8 @@
     "summary": "Explore EE Times\u2019 Silicon 100 picks for 20 AI accelerator startups shaping data center and edge AI\u2014download the report now. The post Silicon 100: 20 AI Accelerator Startups to Watch in 2027 appeared first on EE Times .",
     "image": "https://www.eetimes.com/wp-content/uploads/2026_Silicon-100_AI-Accelerator-Startups_Sally-Ward-Foxton_Cover_Horizontal.jpg",
     "dateAdded": "2026-12-08",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "How to Cultivate Hope in Schools When Society Is in Crisis",
@@ -6703,7 +6732,8 @@
     "summary": "We tend to treat hope as a feeling: something we have in abundance on good days and struggle to find on bad ones. Yet our research highlights that in environments of crisis, hope can no longer be just a feeling; it\u2026",
     "image": "",
     "dateAdded": "2026-12-09",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "Tax Authorities May Know More About Your Business Than You Think",
@@ -6712,7 +6742,8 @@
     "summary": "Sponsor content from Deloitte.",
     "image": "",
     "dateAdded": "2026-12-09",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "From Functional Expert to Strategic Thinker",
@@ -6721,7 +6752,8 @@
     "summary": "Practical exercises to get you and your team out of a siloed headspace.",
     "image": "",
     "dateAdded": "2026-12-09",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-10"
   },
   {
     "title": "How Multinationals Can Compete with a New Generation of Companies in China",
@@ -6730,7 +6762,8 @@
     "summary": "Examples from consumer goods, beauty, and restaurants show how multinationals can compete by adopting three approaches.",
     "image": "",
     "dateAdded": "2026-12-09",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "Inside Bairong\u2019s Bet on a Performance-Based AI Workforce",
@@ -6739,7 +6772,8 @@
     "summary": "A conversation with HBS professor Tsedal Neeley about what happens when AI no longer assists human employees, but does the work itself.",
     "image": "",
     "dateAdded": "2026-12-09",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "TSMC Founder Morris Chang on Building a Company the World Depends On",
@@ -6748,7 +6782,8 @@
     "summary": "A conversation with the legendary founder of the globe\u2019s largest semiconductor maker about building a company that endures in a volatile world.",
     "image": "",
     "dateAdded": "2026-12-09",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "Where physical and digital AI meet: A talk with Trimble CEO Rob Painter",
@@ -6757,7 +6792,8 @@
     "summary": "The leader reflects on his company\u2019s evolution from GPS pioneer to construction technology leader and on how AI could transform the way the built world is designed and constructed.",
     "image": "",
     "dateAdded": "2026-12-09",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "More than machines: Building community on the gym floor",
@@ -6766,7 +6802,8 @@
     "summary": "Informed customers aren\u2019t always loyal ones. Life Fitness / Hammer Strength CEO Jim Pisani explains why his executives spend time in the field and what that\u2019s taught him about keeping people engaged.",
     "image": "",
     "dateAdded": "2026-12-09",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "Retail banking: Is remote advisory the key to keeping your customers?",
@@ -6775,7 +6812,8 @@
     "summary": "Neobanks and AI agents are reshaping customer expectations. Remote advisory offers retail banks a way to compete by deepening customer relationships.",
     "image": "",
     "dateAdded": "2026-12-09",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "Granularity of growth in a turbulent era",
@@ -6784,7 +6822,8 @@
     "summary": "The growth engines of the past decade are faltering, but others are accelerating. New technologies can help leaders find pockets of profitable growth amid disruptive trends.",
     "image": "",
     "dateAdded": "2026-12-09",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "Process Dynamics of EtO Sterilization",
@@ -6793,7 +6832,8 @@
     "summary": "",
     "image": "",
     "dateAdded": "2026-12-09",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "Medtronic-Covidien Deal: A Timeline",
@@ -6802,7 +6842,8 @@
     "summary": "",
     "image": "",
     "dateAdded": "2026-12-09",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips",
@@ -6811,7 +6852,8 @@
     "summary": "The photonic compute startup claims technical advantages over earlier approaches. The post OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips appeared first on EE Times .",
     "image": "https://www.eetimes.com/wp-content/uploads/Ceres-cover-image.jpg",
     "dateAdded": "2026-12-09",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "Quantum Computers Solve Weird Problems. Can Industry Use the Answers?",
@@ -6820,7 +6862,8 @@
     "summary": "South Holland researchers Vedran Dunjko and Matthias M\u00f6ller are investigating what it takes to turn quantum algorithms into useful industrial applications. The post Quantum Computers Solve Weird Problems. Can\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/AdobeStock_2124839711-e1796699632182.jpeg",
     "dateAdded": "2026-12-09",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-10"
   },
   {
     "title": "The Demographics of Data Center Accelerators",
@@ -6829,7 +6872,8 @@
     "summary": "How hardware longevity, architectural productivity, and secondary markets are reshaping semiconductor demand. The post The Demographics of Data Center Accelerators appeared first on EE Times .",
     "image": "https://www.eetimes.com/wp-content/uploads/AdobeStock_2090962639-e1796699080224.jpeg",
     "dateAdded": "2026-12-09",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-10"
   },
   {
     "title": "The whole of capitalism",
@@ -6838,7 +6882,8 @@
     "summary": "The economic order that made the modern world is as much Asian as European. Only its full history can explain the present - by Sven Beckert Read on Aeon",
     "image": "https://images.aeonmedia.co/images/ef0f8bc9-4b1a-4698-9b67-6bd5a379ed73/essay-al-hariri-traders-v2.jpg?width=1200&quality=75&format=auto",
     "dateAdded": "2026-12-09",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-10"
   },
   {
     "title": "Your daydreams are stranger than you think",
@@ -6847,7 +6892,8 @@
     "summary": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche",
     "image": "https://images.aeonmedia.co/images/7916a720-c30c-4221-a2e9-5b09cc0fb7c0/sz-2012-10-14t120000z_1695068494_gm1e8ae0urd01_rtrmadp_3_space-shuttle.jpg?top=133&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
     "dateAdded": "2026-12-09",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-10"
   },
   {
     "title": "Someone else\u2019s war",
@@ -6856,7 +6902,8 @@
     "summary": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia\u2019s war - by Sunita Neupane Read on Psyche",
     "image": "https://images.aeonmedia.co/images/331a7662-94d1-4866-9e7c-71a0606892a4/bloodied-sneaker.jpg?top=231&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
     "dateAdded": "2026-12-09",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-10"
   },
   {
     "title": "Norwegian Language Levels Explained: From A1 to C2",
@@ -6865,6 +6912,178 @@
     "summary": "The post Norwegian Language Levels Explained: From A1 to C2 appeared first on Life in Norway .",
     "image": "",
     "dateAdded": "2026-12-09",
+    "status": "skipped",
+    "decided": "2026-12-10"
+  },
+  {
+    "title": "Our Favorite Books of 2026",
+    "url": "https://greatergood.berkeley.edu/article/item/our_favorite_books_of_2026",
+    "source": "Greater Good",
+    "summary": "Every year, our staff picks some of our favorite books on the science of a meaningful life to highlight for our readers. These books range widely in focus, but they speak to ways of living better by addressing our\u2026",
+    "image": "",
+    "dateAdded": "2026-12-10",
+    "status": "new"
+  },
+  {
+    "title": "How Digital Public Infrastructure Is Reshaping Emerging Markets",
+    "url": "/2026/12/how-digital-public-infrastructure-is-reshaping-emerging-markets",
+    "source": "HBR",
+    "summary": "Government-provided digital systems are creating new customers, enabling new business models, and changing the basis of competition.",
+    "image": "",
+    "dateAdded": "2026-12-10",
+    "status": "new"
+  },
+  {
+    "title": "Is Your Sales Team Built for the AI Era?",
+    "url": "/2026/12/is-your-sales-team-built-for-the-ai-era",
+    "source": "HBR",
+    "summary": "Four ways leaders can rethink hiring, onboarding, coaching, and retention.",
+    "image": "",
+    "dateAdded": "2026-12-10",
+    "status": "new"
+  },
+  {
+    "title": "AI Is Making Risk Tolerance a Core Leadership Skill",
+    "url": "/2026/12/ai-is-making-risk-tolerance-a-core-leadership-skill",
+    "source": "HBR",
+    "summary": "How to get comfortable making big bets.",
+    "image": "",
+    "dateAdded": "2026-12-10",
+    "status": "new"
+  },
+  {
+    "title": "Why fair financing matters for economic mobility",
+    "url": "https://www.mckinsey.com/institute-for-economic-mobility/overview/why-fair-financing-matters-for-economic-mobility",
+    "source": "McKinsey",
+    "summary": "Author Antony Bugg-Levine explains how expanding access to fair financing can help Americans turn hard work and opportunity into ownership, security, and mobility.",
+    "image": "",
+    "dateAdded": "2026-12-10",
+    "status": "new"
+  },
+  {
+    "title": "Don\u2019t sell to yesterday\u2019s tourist: Ten new shifts in Chinese travel",
+    "url": "https://www.mckinsey.com/industries/travel/our-insights/dont-sell-to-yesterdays-tourist-ten-new-shifts-in-chinese-travel",
+    "source": "McKinsey",
+    "summary": "Evolving spending choices, booking habits, and AI usage are defining the next wave of growth for Chinese travelers.",
+    "image": "",
+    "dateAdded": "2026-12-10",
+    "status": "new"
+  },
+  {
+    "title": "The next phase of AI infrastructure",
+    "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-next-phase-of-ai-infrastructure",
+    "source": "McKinsey",
+    "summary": "Vertiv CEO Giordano Albertazzi on why integration, efficiency, scale, and speed will define the decade ahead for data centers.",
+    "image": "",
+    "dateAdded": "2026-12-10",
+    "status": "new"
+  },
+  {
+    "title": "M3 CEO Itaru Tanimura: A philosophy of continuous challenge",
+    "url": "https://www.mckinsey.com/featured-insights/future-of-asia/m3-ceo-itaru-tanimura-a-philosophy-of-continuous-challenge",
+    "source": "McKinsey",
+    "summary": "Itaru Tanimura, one of Japan\u2019s leading executives, unpacks his journey to success with M3.",
+    "image": "",
+    "dateAdded": "2026-12-10",
+    "status": "new"
+  },
+  {
+    "title": "How to Future-Proof Careers in the Age of AI",
+    "url": "https://spectrum.ieee.org/future-proof-careers-ai",
+    "source": "IEEE Spectrum",
+    "summary": "Preuniversity students are watching the rise of artificial intelligence and are wondering: What can I study in college that is future-proof? The premise that AI will substantially reconfigure labor markets is well\u2026",
+    "image": "https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-digitized-graduation-cap-on-a-students-head.jpg?id=68876844&width=980",
+    "dateAdded": "2026-12-10",
+    "status": "new"
+  },
+  {
+    "title": "New Data Center Demos an Energy-Saving Mode",
+    "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+    "source": "IEEE Spectrum",
+    "summary": "As power- grid operators scramble to meet the skyrocketing electricity needs of AI data centers, one data center is being built the other way around: to meet the needs of the grid. When it begins operating in early\u2026",
+    "image": "https://spectrum.ieee.org/media-library/two-large-industrial-buildings-with-flat-roofs-and-a-row-of-diesel-generators-running-the-length-of-one-of-the-buildings.jpg?id=68830549&width=980",
+    "dateAdded": "2026-12-10",
+    "status": "new"
+  },
+  {
+    "title": "FDA's AI Rulebook Wasn't Built for Agentic Devices. Now What?",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYTFkY0J0VVpyZUxEZGZaOU9LT0ZSZXhEY1FhNEVobnJmZHV6X0dyeGZJRVFjT1c3MVQzX3J1ZkNqODZZZE9qYVl4RDlHYWljX0o5VE5UVUJFNmxXaVFrZUxtMmxoSlhPY0VFN3pLREJNbW13NURLTS1FZnlmX21IZ2k0ejRjVm4xMjFOLUFvcndPa2lFTms5T294aEd5dnJnZ2p4dVltQ0RwWXJUUnNYRw?oc=5",
+    "source": "MD+DI",
+    "summary": "",
+    "image": "",
+    "dateAdded": "2026-12-10",
+    "status": "new"
+  },
+  {
+    "title": "Tesla & SpaceX: It Made (Almost) Perfect Sense",
+    "url": "https://www.eetimes.com/tesla-spacex-it-made-almost-perfect-sense/",
+    "source": "EE Times",
+    "summary": "SpaceX and Tesla called off their merger over valuation. However, from a chip perspective, the case for combining them still holds, and it would not be the first time that industrial logic lost to other\u2026",
+    "image": "https://www.eetimes.com/wp-content/uploads/AdobeStock_1626949491_Editorial_Use_Only-e1796850386151.jpeg",
+    "dateAdded": "2026-12-10",
+    "status": "new"
+  },
+  {
+    "title": "Alpha and Omega Semiconductor\u2019s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications",
+    "url": "https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications/",
+    "source": "EE Times",
+    "summary": "Discover AOS SiC MOSFETs and GaN FETs for efficient, high-density AI data center power systems\u2014watch the overview. The post Alpha and Omega Semiconductor\u2019s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU\u2026",
+    "image": "https://www.eetimes.com/wp-content/uploads/AdobeStock_2183073142-e1796828327317.jpeg",
+    "dateAdded": "2026-12-10",
+    "status": "new"
+  },
+  {
+    "title": "Your AI Inference Architecture Is Probably Built for the Wrong Workload",
+    "url": "https://www.eetimes.com/your-ai-inference-architecture-is-probably-built-for-the-wrong-workload/",
+    "source": "EE Times",
+    "summary": "Audit latency-sensitive AI workloads before buying GPUs; memory placement can drive faster, cheaper inference. The post Your AI Inference Architecture Is Probably Built for the Wrong Workload appeared first on EE Times .",
+    "image": "https://www.eetimes.com/wp-content/uploads/AdobeStock_2105161228-e1796612286252.jpeg",
+    "dateAdded": "2026-12-10",
+    "status": "new"
+  },
+  {
+    "title": "Ambiq\u2019s Fumihide Esaka: Building Edge AI Around Energy Efficiency\u00a0",
+    "url": "https://www.eetimes.com/ambiqs-fumihide-esaka-building-edge-ai-around-energy-efficiency/",
+    "source": "EE Times",
+    "summary": "Fumihide Esaka\u2019s career in the semiconductor industry has taken him through International Rectifier, Nihon Inter Electronics, Transphorm and Ambiq Micro. At Ambiq, where he serves as CEO, the business has been built\u2026",
+    "image": "https://www.eetimes.com/wp-content/uploads/thumbnail_303d91.png",
+    "dateAdded": "2026-12-10",
+    "status": "new"
+  },
+  {
+    "title": "BMO Demonstrates Quantum Utility in Machine Learning Feature Selection",
+    "url": "https://www.eetimes.com/bmo-demonstrates-quantum-utility-in-machine-learning-feature-selection/",
+    "source": "EE Times",
+    "summary": "BMO Financial Group reports quantum utility in machine learning, requiring up to 100\u00d7 fewer samples than classical methods. The post BMO Demonstrates Quantum Utility in Machine Learning Feature Selection appeared\u2026",
+    "image": "https://www.eetimes.com/wp-content/uploads/image-a21d1c80.png",
+    "dateAdded": "2026-12-10",
+    "status": "new"
+  },
+  {
+    "title": "The mystery of \u2018Green Arabia\u2019",
+    "url": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
+    "source": "Aeon",
+    "summary": "This \u2018Empty Quarter\u2019 of the world is teaching us that ancient humans were looking for more than just the right climate - by Aeon Video Watch on Aeon",
+    "image": "https://images.aeonmedia.co/images/406323d8-dcc0-4c48-b949-beac5d98b70a/the-mystery-of-green-arabia-landscape-1.jpg?width=1200&quality=75&format=auto",
+    "dateAdded": "2026-12-10",
+    "status": "new"
+  },
+  {
+    "title": "Karl Ove Knausg\u00e5rd: writing for myself",
+    "url": "https://psyche.co/videos/shame-is-a-source-of-beauty-in-the-work-of-karl-ove-knausgard",
+    "source": "Psyche",
+    "summary": "\u2018The rule is go where it burns\u2019: how Karl Ove Knausg\u00e5rd mined his vulnerabilities to write, and how it set him free - Video by BBC Global Watch on Psyche",
+    "image": "https://images.aeonmedia.co/images/c27861c2-441e-4000-b58b-13342aff0a68/karl-ove-knausgard-writing-for-myself-landscape-1-v2.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
+    "dateAdded": "2026-12-10",
+    "status": "new"
+  },
+  {
+    "title": "What an ancient Chinese parable tells us about caring well",
+    "url": "https://psyche.co/ideas/what-an-ancient-chinese-parable-tells-us-about-caring-well",
+    "source": "Psyche",
+    "summary": "From infants to animals, many of those we care for can\u2019t tell us what they need. So we need a \u2018know-how of not-knowing\u2019 - by Lucas Tse Read on Psyche",
+    "image": "https://images.aeonmedia.co/images/19c6891e-beda-4af6-96d2-74ebcae6544a/final-dp-16225-003.jpg?top=134&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
+    "dateAdded": "2026-12-10",
     "status": "new"
   }
 ]
