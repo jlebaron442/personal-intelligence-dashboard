@@ -85,6 +85,11 @@ for i in items:
     if choice:
         i["status"] = choice
         i["decided"] = today
+# Fix partial links (HBR's feed leaves off the domain)
+for i in items:
+    if i["url"].startswith("/"):
+        i["url"] = "https://hbr.org" + i["url"]
+
 
 # 3. Fetch feeds: add new candidates, backfill summary/image on known ones
 by_url = {i["url"]: i for i in items}
@@ -107,6 +112,8 @@ for source, feed in FEEDS.items():
         for title, url, body, e in entries:
             if not url or not title:
                 continue
+            if url.startswith("/"):
+                url = "https://hbr.org" + url
             if source == "MD+DI":  # Google News adds " - Site Name" to titles
                 title = title.rsplit(" - ", 1)[0]
             summary, image = clean(body), feed_image(e, body)
@@ -128,6 +135,9 @@ for source, feed in FEEDS.items():
 
 # 4. Add kept items to content.json; fill gaps from feed data
 content = json.load(open(CONTENT))
+for c in content:
+    if c["url"].startswith("/"):
+        c["url"] = "https://hbr.org" + c["url"]
 content_urls = {c["url"] for c in content}
 added = 0
 for i in items:
