@@ -6922,7 +6922,8 @@
     "summary": "Every year, our staff picks some of our favorite books on the science of a meaningful life to highlight for our readers. These books range widely in focus, but they speak to ways of living better by addressing our\u2026",
     "image": "",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-11"
   },
   {
     "title": "How Digital Public Infrastructure Is Reshaping Emerging Markets",
@@ -6931,7 +6932,8 @@
     "summary": "Government-provided digital systems are creating new customers, enabling new business models, and changing the basis of competition.",
     "image": "",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "Is Your Sales Team Built for the AI Era?",
@@ -6940,7 +6942,8 @@
     "summary": "Four ways leaders can rethink hiring, onboarding, coaching, and retention.",
     "image": "",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "AI Is Making Risk Tolerance a Core Leadership Skill",
@@ -6949,7 +6952,8 @@
     "summary": "How to get comfortable making big bets.",
     "image": "",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "Why fair financing matters for economic mobility",
@@ -6958,7 +6962,8 @@
     "summary": "Author Antony Bugg-Levine explains how expanding access to fair financing can help Americans turn hard work and opportunity into ownership, security, and mobility.",
     "image": "",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "Don\u2019t sell to yesterday\u2019s tourist: Ten new shifts in Chinese travel",
@@ -6967,7 +6972,8 @@
     "summary": "Evolving spending choices, booking habits, and AI usage are defining the next wave of growth for Chinese travelers.",
     "image": "",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "The next phase of AI infrastructure",
@@ -6976,7 +6982,8 @@
     "summary": "Vertiv CEO Giordano Albertazzi on why integration, efficiency, scale, and speed will define the decade ahead for data centers.",
     "image": "",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "M3 CEO Itaru Tanimura: A philosophy of continuous challenge",
@@ -6985,7 +6992,8 @@
     "summary": "Itaru Tanimura, one of Japan\u2019s leading executives, unpacks his journey to success with M3.",
     "image": "",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "How to Future-Proof Careers in the Age of AI",
@@ -6994,7 +7002,8 @@
     "summary": "Preuniversity students are watching the rise of artificial intelligence and are wondering: What can I study in college that is future-proof? The premise that AI will substantially reconfigure labor markets is well\u2026",
     "image": "https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-digitized-graduation-cap-on-a-students-head.jpg?id=68876844&width=980",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "New Data Center Demos an Energy-Saving Mode",
@@ -7003,7 +7012,8 @@
     "summary": "As power- grid operators scramble to meet the skyrocketing electricity needs of AI data centers, one data center is being built the other way around: to meet the needs of the grid. When it begins operating in early\u2026",
     "image": "https://spectrum.ieee.org/media-library/two-large-industrial-buildings-with-flat-roofs-and-a-row-of-diesel-generators-running-the-length-of-one-of-the-buildings.jpg?id=68830549&width=980",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "FDA's AI Rulebook Wasn't Built for Agentic Devices. Now What?",
@@ -7012,7 +7022,8 @@
     "summary": "",
     "image": "",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "Tesla & SpaceX: It Made (Almost) Perfect Sense",
@@ -7021,7 +7032,8 @@
     "summary": "SpaceX and Tesla called off their merger over valuation. However, from a chip perspective, the case for combining them still holds, and it would not be the first time that industrial logic lost to other\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/AdobeStock_1626949491_Editorial_Use_Only-e1796850386151.jpeg",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "Alpha and Omega Semiconductor\u2019s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications",
@@ -7030,7 +7042,8 @@
     "summary": "Discover AOS SiC MOSFETs and GaN FETs for efficient, high-density AI data center power systems\u2014watch the overview. The post Alpha and Omega Semiconductor\u2019s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/AdobeStock_2183073142-e1796828327317.jpeg",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "Your AI Inference Architecture Is Probably Built for the Wrong Workload",
@@ -7039,7 +7052,8 @@
     "summary": "Audit latency-sensitive AI workloads before buying GPUs; memory placement can drive faster, cheaper inference. The post Your AI Inference Architecture Is Probably Built for the Wrong Workload appeared first on EE Times .",
     "image": "https://www.eetimes.com/wp-content/uploads/AdobeStock_2105161228-e1796612286252.jpeg",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "Ambiq\u2019s Fumihide Esaka: Building Edge AI Around Energy Efficiency\u00a0",
@@ -7048,7 +7062,8 @@
     "summary": "Fumihide Esaka\u2019s career in the semiconductor industry has taken him through International Rectifier, Nihon Inter Electronics, Transphorm and Ambiq Micro. At Ambiq, where he serves as CEO, the business has been built\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/thumbnail_303d91.png",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "BMO Demonstrates Quantum Utility in Machine Learning Feature Selection",
@@ -7057,7 +7072,8 @@
     "summary": "BMO Financial Group reports quantum utility in machine learning, requiring up to 100\u00d7 fewer samples than classical methods. The post BMO Demonstrates Quantum Utility in Machine Learning Feature Selection appeared\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/image-a21d1c80.png",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "The mystery of \u2018Green Arabia\u2019",
@@ -7066,7 +7082,8 @@
     "summary": "This \u2018Empty Quarter\u2019 of the world is teaching us that ancient humans were looking for more than just the right climate - by Aeon Video Watch on Aeon",
     "image": "https://images.aeonmedia.co/images/406323d8-dcc0-4c48-b949-beac5d98b70a/the-mystery-of-green-arabia-landscape-1.jpg?width=1200&quality=75&format=auto",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "Karl Ove Knausg\u00e5rd: writing for myself",
@@ -7075,7 +7092,8 @@
     "summary": "\u2018The rule is go where it burns\u2019: how Karl Ove Knausg\u00e5rd mined his vulnerabilities to write, and how it set him free - Video by BBC Global Watch on Psyche",
     "image": "https://images.aeonmedia.co/images/c27861c2-441e-4000-b58b-13342aff0a68/karl-ove-knausgard-writing-for-myself-landscape-1-v2.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-11"
   },
   {
     "title": "What an ancient Chinese parable tells us about caring well",
@@ -7084,7 +7102,8 @@
     "summary": "From infants to animals, many of those we care for can\u2019t tell us what they need. So we need a \u2018know-how of not-knowing\u2019 - by Lucas Tse Read on Psyche",
     "image": "https://images.aeonmedia.co/images/19c6891e-beda-4af6-96d2-74ebcae6544a/final-dp-16225-003.jpg?top=134&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "4 Mistakes to Avoid When Launching a Breakthrough Product",
@@ -7093,7 +7112,8 @@
     "summary": "First, don\u2019t confuse early adopters with the broader market.",
     "image": "",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-11"
   },
   {
     "title": "Innovation Summit 2026: IDEO\u2019s Mike Peng on How to Lead Innovation",
@@ -7102,7 +7122,8 @@
     "summary": "A conversation with the leader of a global design consultancy on how to empower experimentation and create the conditions for success.",
     "image": "",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "Business value and disruption from AI",
@@ -7111,7 +7132,8 @@
     "summary": "AI will expand value while disrupting who holds it. With up to $12 trillion at stake by 2035, businesses should look to the competitive advantages that AI strengthens and move early.",
     "image": "",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "The future of marketing: Unlocking enterprise growth with AI",
@@ -7120,7 +7142,8 @@
     "summary": "CEOs expect measurable growth from marketing. CMOs can reinvent marketing using agentic AI as a true engine of growth, but success requires redesigning the organization, not just adopting the tools.",
     "image": "",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "Why OpenAI\u2019s chief economist is bullish on humans",
@@ -7129,7 +7152,8 @@
     "summary": "Ronnie Chatterji explains why some AI projects succeed and others fail\u2014and why human judgment is vital to converting AI investment into growth.",
     "image": "",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "Putting AI to work when disaster strikes",
@@ -7138,7 +7162,8 @@
     "summary": "McKinsey helped found Data Insights for Social and Humanitarian Action (DISHA), a UN Global Pulse-led initiative that brings together humanitarian organizations, technology companies, data providers, and funders. The\u2026",
     "image": "",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "Wireless Power For Medical Devices",
@@ -7147,7 +7172,8 @@
     "summary": "",
     "image": "",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "3C Datalec Merger Drives Americas Expansion from Canada",
@@ -7156,7 +7182,8 @@
     "summary": "3D Datalec sees skilled labor as the biggest constraint on data center growth, so it plans to train its own engineers in Calgary to serve international customers. The post 3C Datalec Merger Drives Americas Expansion\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/3CDatalecCalgary-covercarousel.png",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "Connector Selection for Safety and Security Systems",
@@ -7165,7 +7192,8 @@
     "summary": "Safety and security equipment depends on connections that maintain power, communications, and fault reporting despite moisture, vibration, temperature changes, and physical interference. Engineers must also\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/ALTW_Safety_Security_EETimes_425x230.png",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "Google to Install Quantum Computer at MIT in 2028",
@@ -7174,7 +7202,8 @@
     "summary": "Google will install its first university-based quantum computing system in MIT\u2019s new Quantum Systems Laboratory by 2028. The post Google to Install Quantum Computer at MIT in 2028 appeared first on EE Times .",
     "image": "https://www.eetimes.com/wp-content/uploads/A-rendering-of-Building-39-which-will-be-the-home-of-the-MIT-Quantum-Systems-Laboratory-on-MITs-campus_Courtesy-of-HGA.jpg",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "Ani",
@@ -7183,7 +7212,8 @@
     "summary": "To help the dead in their journey to reincarnation, these Tibetan nuns work, pray, and keep a light burning day and night - by Aeon Video Watch on Aeon",
     "image": "https://images.aeonmedia.co/images/aae7acb0-afc9-420b-94c8-71b1228e0fc8/ani-landscape-1-v2.jpg?width=1200&quality=75&format=auto",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "Our vital systems",
@@ -7192,7 +7222,8 @@
     "summary": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they\u2019re failing - by Nathalie Pettorelli Read on Aeon",
     "image": "https://images.aeonmedia.co/images/be13b049-9b42-4189-8f6c-32194a98245d/essay-panos_00292351.jpg?width=1200&quality=75&format=auto",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "How to find your way through a cancer diagnosis",
@@ -7201,7 +7232,8 @@
     "summary": "Amid the shock and uncertainty, there are ways you can steady yourself and support those close to you - by Jane Clark Read on Psyche",
     "image": "https://images.aeonmedia.co/images/7fc9adc0-c71c-4a7e-9bc9-6c4970adf753/sz-compagnons-rnmrwtby_nu-unsplash.jpg?top=100&left=0&cropWidth=1920&cropHeight=1080&width=1200&quality=75&format=auto",
     "dateAdded": "2026-12-10",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-11"
   },
   {
     "title": "Norwegian Sayings and Expressions: What They Really Mean",
@@ -7210,6 +7242,43 @@
     "summary": "The post Norwegian Sayings and Expressions: What They Really Mean appeared first on Life in Norway .",
     "image": "",
     "dateAdded": "2026-12-10",
+    "status": "kept",
+    "decided": "2026-12-11"
+  },
+  {
+    "title": "Why Aren\u2019t Activist Investors Targeting Nvidia?",
+    "url": "https://hbr.org/2026/12/why-arent-activist-investors-targeting-nvidia",
+    "source": "HBR",
+    "summary": "Lessons for boards on when activist investors choose to apply pressure\u2014and when they don\u2019t.",
+    "image": "",
+    "dateAdded": "2026-12-11",
+    "status": "new"
+  },
+  {
+    "title": "The Biggest Return on AI Will Come From People",
+    "url": "https://hbr.org/sponsored/2026/12/the-biggest-return-on-ai-will-come-from-people",
+    "source": "HBR",
+    "summary": "Sponsor content from DevRev.",
+    "image": "",
+    "dateAdded": "2026-12-11",
+    "status": "new"
+  },
+  {
+    "title": "Muffet McGraw on winning: Let the team own the goal",
+    "url": "https://www.mckinsey.com/featured-insights/muffet-mcgraw-on-winning-let-the-team-own-the-goal",
+    "source": "McKinsey",
+    "summary": "The Hall of Fame basketball coach on why winning is about the process, learning from every loss, and the four most important words a leader can say.",
+    "image": "",
+    "dateAdded": "2026-12-11",
+    "status": "new"
+  },
+  {
+    "title": "Bel Fuse Expands India Manufacturing as It Diversifies from China",
+    "url": "https://www.eetimes.com/bel-fuse-expands-india-manufacturing-as-it-diversifies-from-china/",
+    "source": "EE Times",
+    "summary": "Bel Fuse is adding India capacity and a Noida sales hub to diversify from China and attract data center, rail, industrial customers. The post Bel Fuse Expands India Manufacturing as It Diversifies from China appeared\u2026",
+    "image": "https://www.eetimes.com/wp-content/uploads/feature-image-4.png",
+    "dateAdded": "2026-12-11",
     "status": "new"
   }
 ]
