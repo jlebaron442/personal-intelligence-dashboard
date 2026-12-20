@@ -7952,7 +7952,8 @@
     "summary": "A study of 1,718 white-collar workers found that being too detailed about employees\u2019 weaknesses can hinder their development. Here\u2019s what to do instead.",
     "image": "",
     "dateAdded": "2026-12-16",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-20"
   },
   {
     "title": "Companies Can\u2019t Just Adopt AI. They Need to Rethink How They\u2019re Organized.",
@@ -7961,7 +7962,8 @@
     "summary": "Apple, Haier, and Bayer offer three different models.",
     "image": "",
     "dateAdded": "2026-12-16",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "The Comments on Your Social Media Ads Are Costing You Money",
@@ -7970,7 +7972,8 @@
     "summary": "Treat comment moderation as part of paid media performance.",
     "image": "",
     "dateAdded": "2026-12-16",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Agents need master data management, and it needs them",
@@ -7979,7 +7982,8 @@
     "summary": "AI agents are both dependents and orchestrators of master data. They need organized data to operate but can also do the work of keeping it organized, accessible, and trustworthy.",
     "image": "",
     "dateAdded": "2026-12-16",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "J&J Wins Clearance for Velys Robotic-Assisted Solution",
@@ -7988,7 +7992,8 @@
     "summary": "",
     "image": "",
     "dateAdded": "2026-12-16",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "DESIGN : Requirements Management in Medical Device Development",
@@ -7997,7 +8002,8 @@
     "summary": "",
     "image": "",
     "dateAdded": "2026-12-16",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-20"
   },
   {
     "title": "IBM Explains How Quantum Will Make Billions by 2030",
@@ -8006,7 +8012,8 @@
     "summary": "IBM targets $5B in quantum business by 2030, citing quantum advantage, fault tolerance, and client demand. The post IBM Explains How Quantum Will Make Billions by 2030 appeared first on EE Times .",
     "image": "https://www.eetimes.com/wp-content/uploads/IBM-Quantum-System-Two-01-with-people.jpg",
     "dateAdded": "2026-12-16",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout",
@@ -8015,7 +8022,8 @@
     "summary": "When a differential pair loses its balance, the symptoms show up late and expensively: closed eyes, failed EMC scans, and a board respin. This practical field guide gives high-speed PCB designers a clear framework\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/image-1-2.jpeg",
     "dateAdded": "2026-12-16",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters",
@@ -8024,7 +8032,8 @@
     "summary": "The clock that drives a high-speed data converter can set its performance limit, ahead of the converter itself. Timing error at the sampling instant becomes voltage error, and the effect grows with input frequency\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/EE_Times_image_425x230.png",
     "dateAdded": "2026-12-16",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "SGS Wins Top Security Platform Award",
@@ -8033,7 +8042,8 @@
     "summary": "SGS combines global cybersecurity resources with local testing expertise to help Taiwanese companies meet evolving international product security requirements. The post SGS Wins Top Security Platform Award appeared\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/sgs_thumbnail-2.jpg",
     "dateAdded": "2026-12-16",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Dutch Photonic Memory Startup Raises Pre-Seed",
@@ -8042,7 +8052,8 @@
     "summary": "The potential for a photonic memory is huge, especially when combined with photonic compute platforms for AI. The post Dutch Photonic Memory Startup Raises Pre-Seed appeared first on EE Times .",
     "image": "https://www.eetimes.com/wp-content/uploads/memStera_Founders-sq.jpg",
     "dateAdded": "2026-12-16",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Plato\u2019s ship of state",
@@ -8051,7 +8062,8 @@
     "summary": "For Plato, the state was a ship ruled by the power of persuasion rather than the art of navigation \u2013 sound familiar? - by Aeon Video Watch on Aeon",
     "image": "https://images.aeonmedia.co/images/616e35fa-bb7d-4a22-8e27-e7254899a16d/platos-ship-of-state-landscape-1.jpg?width=1200&quality=75&format=auto",
     "dateAdded": "2026-12-16",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-20"
   },
   {
     "title": "Why catharsis isn\u2019t the answer to anger",
@@ -8060,7 +8072,8 @@
     "summary": "Venting or lashing out when you\u2019re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche",
     "image": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
     "dateAdded": "2026-12-16",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "How to become dirtbag rich",
@@ -8069,7 +8082,8 @@
     "summary": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche",
     "image": "https://images.aeonmedia.co/images/a5ff7bd7-9007-4ff1-b494-18fc8a05c32a/img_5864-2.jpg?top=425&left=0&cropWidth=3328&cropHeight=1872&width=1200&quality=75&format=auto",
     "dateAdded": "2026-12-16",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "The Weekly State of the Union, in Real Life",
@@ -8078,7 +8092,8 @@
     "summary": "Discover how to make a weekly State of the Union meeting work for your relationship with practical tips for appreciation, better communication, resolving conflict, and staying connected during busy seasons. The post\u2026",
     "image": "",
     "dateAdded": "2026-12-16",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-20"
   },
   {
     "title": "The future of US consumer credit cards: Competing beyond the rewards race",
@@ -8087,7 +8102,8 @@
     "summary": "As the rewards-based model reaches saturation, issuers need to evolve the ways in which they compete. Three new models could change the game.",
     "image": "",
     "dateAdded": "2026-12-16",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Competing in an escalation era: Six strategies for tech, media, and telecom",
@@ -8096,7 +8112,8 @@
     "summary": "Tech, media, and telecom companies have helped build today\u2019s AI-driven economy. Yet to compete in this dynamic era, many may have to choose a new strategy built around a unique advantage they can escalate.",
     "image": "",
     "dateAdded": "2026-12-16",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
@@ -8105,7 +8122,8 @@
     "summary": "What\u2019s an engaging way to motivate IEEE\u2019s global community to develop innovative educational programs for youngsters, sparking their interest in engineering and inspiring them to solve real-world problems? Hold a\u2026",
     "image": "https://spectrum.ieee.org/media-library/a-group-of-teenage-girls-working-together-on-an-educational-computer-game.jpg?id=68925127&width=980",
     "dateAdded": "2026-12-16",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "What FDA's First AI Warning Letter Means for Your QMS",
@@ -8114,7 +8132,8 @@
     "summary": "",
     "image": "",
     "dateAdded": "2026-12-16",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Funding a Medical Device Start-Up",
@@ -8123,7 +8142,8 @@
     "summary": "",
     "image": "",
     "dateAdded": "2026-12-16",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-20"
   },
   {
     "title": "TSMC to Build $22.6B Fab in Texas",
@@ -8132,7 +8152,8 @@
     "summary": "TSMC\u2019s $22.6B Texas fab is pushing U.S. chipmaking deeper into AI-driven expansion alongside Samsung and SpaceX. The post TSMC to Build $22.6B Fab in Texas appeared first on EE Times .",
     "image": "https://www.eetimes.com/wp-content/uploads/AdobeStock_1559573049-e1790782806245.jpeg",
     "dateAdded": "2026-12-16",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Year In Review: The Knowledge Project",
@@ -8141,7 +8162,8 @@
     "summary": "We\u2019re revisiting the best advice and lessons from this year to guide your thinking in 2027. In this episode you\u2019ll learn how to: Build habits that actually stick using the \u201ctwo-minute rule\u201d (James Clear, author of\u2026",
     "image": "",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "How Holiday Memories Evolve Over Time",
@@ -8150,7 +8172,8 @@
     "summary": "The roast is carved, the green beans are making their way around the table, and your brother, with a mouthful of mashed potatoes, says, \u201cRemember the year the yams caught fire?\u201d Of course you remember. Everybody\u2026",
     "image": "",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "How Large Companies Can Reinvigorate Growth and Value Creation",
@@ -8159,7 +8182,8 @@
     "summary": "A study of \u201ccorporate vitality\u201d identifies 15 markers\u2014and the management practices\u2014that are the biggest drivers of performance.",
     "image": "",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Nvidia\u2019s Governance Crisis Is a Warning for Boards",
@@ -8168,7 +8192,8 @@
     "summary": "Are you sure that your board would have done anything differently?",
     "image": "",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "AI Is Rewriting the Economics of Fraud",
@@ -8177,7 +8202,8 @@
     "summary": "What leaders need to know about how fraud is changing and how they can protect their organizations.",
     "image": "",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Innovation Summit 2026: Lumen Technologies\u2019 Kate Johnson on Reinventing Infrastructure for the AI Era",
@@ -8186,7 +8212,8 @@
     "summary": "A conversation with the global communications services CEO about accelerating transformation by putting people first.",
     "image": "",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Out-invent, don\u2019t out-execute: Noubar Afeyan on turning ideas into companies",
@@ -8195,7 +8222,8 @@
     "summary": "The founder and CEO of Flagship Pioneering and cofounder and chairman of Moderna explains how future-back thinking and tackling uncertainty have led to the formation of 130-plus new companies.",
     "image": "",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Beyond the balance sheet: Technology is reshaping commercial deposits",
@@ -8204,7 +8232,8 @@
     "summary": "As technology transforms corporate liquidity, banks will need to move beyond deposit-centric strategies and compete for a deeper role in client workflows.",
     "image": "",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Beyond backup: The new economics of battery storage at AI data centers",
@@ -8213,7 +8242,8 @@
     "summary": "The race to build AI data centers is becoming a race for electricity. Here\u2019s how battery storage is helping operators get on line faster, stay ahead, and improve their economics.",
     "image": "",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "How agentic modernization can break the tech-debt spiral to enable AI at scale",
@@ -8222,7 +8252,8 @@
     "summary": "AI won\u2019t automatically make legacy modernization easy. But it can help companies understand their technology estates to simplify scope before they modernize and then accelerate delivery.",
     "image": "",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "From muscle to momentum: The velocity premium in synergy realization",
@@ -8231,7 +8262,8 @@
     "summary": "Ambition sets the ceiling on synergy value, but speed determines how much of it is reached. Our latest research shows what the fastest acquirers do differently, and where AI can help.",
     "image": "",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Regulatory & Quality recent news | MDDI",
@@ -8240,7 +8272,8 @@
     "summary": "",
     "image": "",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Opportunities for PVC Replacement in Medical Solution Containers",
@@ -8249,7 +8282,8 @@
     "summary": "",
     "image": "",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Nordic Plugs Into Edge AI\u2019s Silent Revolution",
@@ -8258,7 +8292,8 @@
     "summary": "Nordic CEO said that edge AI will come to every device. The wireless MCU company is adding NPU capabilities to all its product lines. The post Nordic Plugs Into Edge AI\u2019s Silent Revolution appeared first on EE Times .",
     "image": "https://www.eetimes.com/wp-content/uploads/Vegard-Wollan_Nordic-Semiconductor.jpg",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "De-Risk Electronics Design with Material Characterization",
@@ -8267,7 +8302,8 @@
     "summary": "Precise Validation for Your Electronics Design. Discover how material characterization can inform decision-making for more reliable electronics, from PSAs and TIMs to materials used in flexible circuits. Optimize\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/EETime-eBook-425x230-2.png",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Trust Makes AI Acceleration Possible in Semiconductor Engineering",
@@ -8276,7 +8312,8 @@
     "summary": "Read how Calibre uses AI to accelerate semiconductor verification and manufacturing while maintaining the accuracy and reliability engineers trust. The post Trust Makes AI Acceleration Possible in Semiconductor\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/IC-Silicon-wafer-thumbnail_600x340.png",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "BIWIN to Show AI Memory and High-Density Storage at CES 2027",
@@ -8285,7 +8322,8 @@
     "summary": "Enabling the Next Wave of AI Computing: BIWIN Brings High-Bandwidth Memory and High-Density Storage to CES 2027 BIWIN, a leading provider of memory and storage solutions, will showcase its latest technologies at CES\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/thumbnail-image-5.jpg",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "ASI Powering Implantable Medical Devices with Ultra-low-power ASICs",
@@ -8294,7 +8332,8 @@
     "summary": "ASI develops ultra-low-power mixed-signal ASICs for implantable devices that must operate reliably for decades. The post ASI Powering Implantable Medical Devices with Ultra-low-power ASICs appeared first on EE Times .",
     "image": "https://www.eetimes.com/wp-content/uploads/\u81f4\u8a5e\u8207\u9812\u734e-1733.jpg",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Consumer Memory Crunch, U.S. Manufacturing Push Behind Apple-Micron Deal",
@@ -8303,7 +8342,8 @@
     "summary": "Micron will produce LPDDR5X memory chips for Apple\u2019s in-house cellular modems at its Virginia fab. The post Consumer Memory Crunch, U.S. Manufacturing Push Behind Apple-Micron Deal appeared first on EE Times .",
     "image": "https://www.eetimes.com/wp-content/uploads/Micron-LPDDR5X-memory.jpg",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications\u00a0",
@@ -8312,7 +8352,8 @@
     "summary": "Discover how Honeywell is making pressure sensing easier for engineers designing next-generation medical, industrial, and connected devices. The post Simplifying Sensor Selection, Accelerating Design, and Enabling\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/Honeywell-Featured-Image.png",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Building Smarter, More Secure Automation Networks with Single Pair Ethernet (10BASE-T1S)",
@@ -8321,7 +8362,8 @@
     "summary": "Join this webinar to explore how NXP is helping advance building automation with its next-generation Single Pair Ethernet solution. The post Building Smarter, More Secure Automation Networks with Single Pair Ethernet\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/NXP_Safety-Featured-Image.png",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "From Sensors to Decisions: Building Deterministic Edge Intelligence with DSP",
@@ -8330,7 +8372,8 @@
     "summary": "Join us and explore how Analog Devices' digital signal processors bridge the gap between physical sensor inputs and real-time decisions. The post From Sensors to Decisions: Building Deterministic Edge Intelligence\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/ADI-1-27-and-2-3.png",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "The search for dark matter",
@@ -8339,7 +8382,8 @@
     "summary": "Something is holding galaxies together, and we know an awful lot about it, but we still don\u2019t know what it actually is - by Aeon Video Watch on Aeon",
     "image": "https://images.aeonmedia.co/images/450cde4a-6981-4990-90e4-75438a0a19aa/the-search-for-dark-matter-landscape-1.jpg?width=1200&quality=75&format=auto",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-20"
   },
   {
     "title": "The afterlife of certainty",
@@ -8348,7 +8392,8 @@
     "summary": "In 1997, 39 members of Heaven\u2019s Gate killed themselves to board a spacecraft. Two ex-members still believe they made it. Why? - by Henrick Karoliszyn Read on Aeon",
     "image": "https://images.aeonmedia.co/images/cbf6e515-7a64-4f56-9979-28e1c3687d92/essay-gettyimages-1321525076.jpg?width=1200&quality=75&format=auto",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "The popular idea of \u2018masked\u2019 autism and ADHD doesn\u2019t add up",
@@ -8357,7 +8402,8 @@
     "summary": "When almost any behaviour can be read as a hidden symptom, diagnosis loses its meaning and people can get mislabelled - by Ben Lovett Read on Psyche",
     "image": "https://images.aeonmedia.co/images/2c9d531f-354b-4887-9155-3914e12ae8d8/sz-this-marc-andre-paradis-obmzkzeza5c-unsplash.jpg?top=131&left=0&cropWidth=2512&cropHeight=1413&width=1200&quality=75&format=auto",
     "dateAdded": "2026-12-17",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "The Top 10 Insights From the \u201cScience of a Meaningful Life\u201d in 2026",
@@ -8366,7 +8412,8 @@
     "summary": "When things feel stuck\u2014whether in our own lives or in our collective existence as a society\u2014something has to change. Many of this year\u2019s top scientific insights question behaviors that many of us fall into or big\u2026",
     "image": "",
     "dateAdded": "2026-12-18",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-20"
   },
   {
     "title": "Striking the Optimal Balance Through Changing AI Token Economics",
@@ -8375,7 +8422,8 @@
     "summary": "Sponsor content from Micron.",
     "image": "",
     "dateAdded": "2026-12-18",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Making It Safe to Speak Up About AI",
@@ -8384,7 +8432,8 @@
     "summary": "HBS professor Amy Edmondson on how to ensure that fear doesn\u2019t undermine your transformation efforts.",
     "image": "",
     "dateAdded": "2026-12-18",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "3 M&A Earnout Traps that Can Result in Litigation",
@@ -8393,7 +8442,8 @@
     "summary": "Research shows that legal issues typically arise from the language of the earnout clauses and in the way they are structured.",
     "image": "",
     "dateAdded": "2026-12-18",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Leading in Your Second Language",
@@ -8402,7 +8452,8 @@
     "summary": "Even experienced leaders can doubt themselves. Here are four mindset shifts you can make.",
     "image": "",
     "dateAdded": "2026-12-18",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-20"
   },
   {
     "title": "Economic conditions outlook, 2026",
@@ -8411,7 +8462,8 @@
     "summary": "Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents\u2014for both its potential risks and its opportunities for growth.",
     "image": "",
     "dateAdded": "2026-12-18",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "China\u2019s Rising Fashion Stars: From Domestic Champions to Global Challengers",
@@ -8420,7 +8472,8 @@
     "summary": "For decades, international fashion companies have viewed China primarily as a major consumer market and a critical link in their global supply chains. Increasingly, however, they need to look at China through another\u2026",
     "image": "",
     "dateAdded": "2026-12-18",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Pricing to win in corporate and commercial banking",
@@ -8429,7 +8482,8 @@
     "summary": "When pricing is done well, it can deepen relationships, improve profitability, and help support a bank\u2019s growth strategy.",
     "image": "",
     "dateAdded": "2026-12-18",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Why Tonga Is Betting on Underwater Volcano Power",
@@ -8438,7 +8492,8 @@
     "summary": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation\u2019s lack of land and frequent storms discourage building new energy\u2026",
     "image": "https://spectrum.ieee.org/media-library/aerial-image-of-a-mustache-shaped-island-with-a-plume-of-volcanic-smoke-coming-from-it.jpg?id=68899187&width=980",
     "dateAdded": "2026-12-18",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Congress Reintroduces Act to Speed Up Access to FDA-Approved Medical Devices",
@@ -8447,7 +8502,8 @@
     "summary": "",
     "image": "",
     "dateAdded": "2026-12-18",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "The Hidden Cost of Idle Qubits",
@@ -8456,7 +8512,8 @@
     "summary": "Idle qubit errors and slow measurement can erase gate-fidelity gains; design quantum hardware around full error-correction cycles. The post The Hidden Cost of Idle Qubits appeared first on EE Times .",
     "image": "https://www.eetimes.com/wp-content/uploads/AdobeStock_821086277-e1797612003227.jpeg",
     "dateAdded": "2026-12-18",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "IBM, IonQ Make the Case for Enterprise Quantum Computing",
@@ -8465,7 +8522,8 @@
     "summary": "Quantum systems are starting to go from labs to the enterprise, and that's when CIOs start to care. The post IBM, IonQ Make the Case for Enterprise Quantum Computing appeared first on EE Times .",
     "image": "https://www.eetimes.com/wp-content/uploads/image-bc34da73.jpeg",
     "dateAdded": "2026-12-18",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI",
@@ -8474,7 +8532,8 @@
     "summary": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting with AWS. The post STMicro Hopes Its Manufacturing Expertise Will Unlock\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/AdobeStock_534562637_Editorial_Use_Only.jpeg",
     "dateAdded": "2026-12-18",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Doulas at the threshold",
@@ -8483,7 +8542,8 @@
     "summary": "The war over childbirth pits safety against sovereignty. I\u2019m a doula, and I\u2019ve learned that each side sees only half the risk - by Sunni Hart Read on Aeon",
     "image": "https://images.aeonmedia.co/images/dd2649cb-acd1-4c1d-aed0-88a6af09cf7a/essay-ilsawynnehoelscher_12m_image5.jpg?width=1200&quality=75&format=auto",
     "dateAdded": "2026-12-18",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "The happiest people in the world?",
@@ -8492,7 +8552,8 @@
     "summary": "The famous ranking rests on a single survey question \u2013 ask another one, and a very different country comes out on top - Video by Howtown Watch on Psyche",
     "image": "https://images.aeonmedia.co/images/b240f0c0-49d9-4442-9ade-297193ba50cb/the-happiest-people-in-the-world-landscape-2.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
     "dateAdded": "2026-12-18",
-    "status": "new"
+    "status": "featured",
+    "decided": "2026-12-20"
   },
   {
     "title": "Notes on lucidity",
@@ -8501,7 +8562,8 @@
     "summary": "After learning to lucid dream, my consciousness stretched into sleep. Less was waiting when I awoke - by Lyndsey Garrett Read on Psyche",
     "image": "https://images.aeonmedia.co/images/345b01b7-de4c-4c4e-9538-e3cea1c25d49/sz-rafael-de-nadai-a-uyhn_zt9o-unsplash.jpg?top=0&left=0&cropWidth=2576&cropHeight=1449&width=1200&quality=75&format=auto",
     "dateAdded": "2026-12-18",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-20"
   },
   {
     "title": "In Pictures: Exploring Bergen\u2019s Troll Forest",
@@ -8510,7 +8572,8 @@
     "summary": "The post In Pictures: Exploring Bergen\u2019s Troll Forest appeared first on Life in Norway .",
     "image": "",
     "dateAdded": "2026-12-18",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-20"
   },
   {
     "title": "Leading change at a legacy institution: Lessons from the World Bank",
@@ -8519,7 +8582,8 @@
     "summary": "The World Bank\u2019s goals have profound real-world impact, from wider access to electricity to better healthcare. Achieving them means transforming how people work, think, and make decisions every day.",
     "image": "",
     "dateAdded": "2026-12-19",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-20"
   },
   {
     "title": "Powering Progress With Renewable Energy",
@@ -8528,7 +8592,8 @@
     "summary": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That\u2019s why Wei Jen\u2026",
     "image": "https://spectrum.ieee.org/media-library/an-older-man-in-a-tuxedo-speaking-on-stage-behind-a-podium.jpg?id=68925172&width=980",
     "dateAdded": "2026-12-19",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Building a Better Medical Device Supply Chain",
@@ -8537,7 +8602,8 @@
     "summary": "",
     "image": "",
     "dateAdded": "2026-12-19",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-20"
   },
   {
     "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
@@ -8546,7 +8612,8 @@
     "summary": "AI-driven crypto warnings make PQC hardware urgent; audit roots of trust, secure boot, and crypto agility before deadlines hit. The post The Post-Quantum Era Arrived Early. Is Your Silicon Ready? appeared first on EE\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/AdobeStock_2226659198-e1797629194714.jpeg",
     "dateAdded": "2026-12-19",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Spain Creates One Semiconductor Company Every Month",
@@ -8555,7 +8622,8 @@
     "summary": "More than 1,000 attendees joined CHIPNATION 2026 highlighting four years of rapid growth and scaling challenges across the semiconductor ecosystem in Spain. The post Spain Creates One Semiconductor Company Every\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/CHIPNATION-e1797611579533.jpeg",
     "dateAdded": "2026-12-19",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "13 Major Festivals and Events in Norway in 2027",
@@ -8564,7 +8632,8 @@
     "summary": "The post 13 Major Festivals and Events in Norway in 2027 appeared first on Life in Norway .",
     "image": "",
     "dateAdded": "2026-12-19",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-20"
   },
   {
     "title": "Norway\u2019s Most Downloaded iPhone Apps in 2026",
@@ -8573,6 +8642,43 @@
     "summary": "The post Norway\u2019s Most Downloaded iPhone Apps in 2026 appeared first on Life in Norway .",
     "image": "",
     "dateAdded": "2026-12-19",
+    "status": "skipped",
+    "decided": "2026-12-20"
+  },
+  {
+    "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+    "url": "https://spectrum.ieee.org/california-deepfake-law",
+    "source": "IEEE Spectrum",
+    "summary": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says.\u2026",
+    "image": "https://spectrum.ieee.org/media-library/abstract-portrait-of-a-bespectacled-person-fragmented-by-digital-glitch-blocks.png?id=68899479&width=980",
+    "dateAdded": "2026-12-20",
+    "status": "new"
+  },
+  {
+    "title": "FDA Approves J&J's VARIPULSE Pro Platform for AFib Ablation",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWEs3T0U1REs4azFuWG1laG42cWxPdlNEUjBzVmRZYUUxd2dRbEltbGlydG1iN2Q0aFlBSDFCakRWbGsxa0FIZVdoY1djNzEtTWlDck1KUlBfYXZuUGhYSkRMOWZ1NE9DdlQ2cEpLZkduMG1JV0FlNVVLQjE1RkxsRzctUno5RFEzS28yRFZucC03YzNwbGNHaVllNTFCUk1MM01B?oc=5",
+    "source": "MD+DI",
+    "summary": "",
+    "image": "",
+    "dateAdded": "2026-12-20",
+    "status": "new"
+  },
+  {
+    "title": "Biggest Trends in the Diabetes Tech Market",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ09abXIxRU1wNmRGRFgzeWlhc1lKcVU5X0o2ZXBCODhSZHVKU3QwQXBiSEFiNFFPbTNtNFcwWlY0b1BHS0tRVEMyOUU1TVV1YlpZbmN3NWNmX055U2tJOXZQSmd2bGpEMnBvNDJ5UEZ4TW4tVVFWSk1UT3lmaE1KTXFXeWk?oc=5",
+    "source": "MD+DI",
+    "summary": "",
+    "image": "",
+    "dateAdded": "2026-12-20",
+    "status": "new"
+  },
+  {
+    "title": "An Exoskeleton First: FDA Clears ReWalk",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUJUTktkWUVIbGVDMHd3b09YSUNzQXljUkRyaXJiZTE2bXAzWXZhUTlrY2FXRVNQU0VHNDNDUU0waW5TTGZJdzZsWFdLdzgwU29WR0FRdnhtTklDeEl2aGNhUFZabV9tRUN4ZkdZS0lXR3RYM2lTNHN5bmd3dmtBTWgxUWpxTWJLUzRRZA?oc=5",
+    "source": "MD+DI",
+    "summary": "",
+    "image": "",
+    "dateAdded": "2026-12-20",
     "status": "new"
   }
 ]
