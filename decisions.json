@@ -1,1 +1,27 @@
-{}
+{
+  "https://spectrum.ieee.org/analog-ai-chips": "skipped",
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb1piY1dpZ2MtOTkzS1IzOG16Y05tWVk5ejBudlkzYlowUmREZ2xoeTYxTG13SEJOWkh5cTZKajNZcWhXcHhPVGV4YTVodjFrWkNCampqQ3BhM0R1dHUzWElRS0M2Z3ljSy16b2xOb1FEbTEyaVNwRVNkUHBuMDkxdVNkc3JVVVI3N0lVZkwtVTZhcHUxV0lfVlE2MUk3blVFZy03bQ?oc=5": "skipped",
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbjhfdkVyUWh4YXlzcTFMaUsxdldqdlNleUU2aDdvaVhGcW04X0NhQldBblVNY0NBZVYzbFQxeHk4cHgwZGRvWGxaWG11ZTRkekR0WTNwbXQ4N0Zsak1SWjhqNFdTYzVhLUU0R0RpdnFMclBoTFBtNWVpTDJJN3Y3Z015YXlsS2ZYUG5oTVB1R0dPcFQ3NXJWbHRmZ21aeW83eTR0c0p6LUc4SUszS0g4UXpmNkJwUWhVRnBiTQ?oc=5": "skipped",
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNDBEeV85Y1lSdkZ6ZnFGV05LUURKUzhBQXpiQW41MnpTQTgtVXozRnk3ajdwYjNfX0Q2SmZVVlVzVm5HbDdPaHJWSlFTcnZhcG1lN3hwS05PbEFjdm40djJwWjdLOTNMNUxZWTBoM0Joa0R0SjhiUnJ0N09LWmRQejFzaGJ0QmRNd1ZHMmYyTFRYZXRsNjdvWkd1eFhZcUE?oc=5": "skipped",
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdlZXYkJ2N0EtX2plbm4tRWlDRE52UmlQMmNuWjQ1RmVwZk5sOFBOejBkNWs1TXBHQ0RyZlJ2SHRqZmJ5czBvNmJsVlF5YjVha3ZGUzlpaGVuQlU3UlNmMXF2ZWRPN18tZm9NUm83TkxKWlBLSHJ6NE9oSVlyYzZsSnhzX0Ruek5TZE82WVhESUVUVWJQcEpB?oc=5": "skipped",
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbGhRWHkxSXpKM2YwNGVxdTVGNHBxSldUOHRNOFo2eVhZWW0zTlVOSG53MW5WVkNEYmhxVVpMRGF2RlZ4MVZjV1M0dGRRLS10eVZzU2F2YnZZZHI0ZXhsY29rbnQtN0Qyak5pSDZtUTR6ZnRPUmZESjI3VVBkQUtMM0ViVTQ5OGRGTldKdjlwVnZMX0NTS2IwOHJESlFuUUdPZ2xEcmNQYXRqVXl4M0t3QUhIbUowd0hjVlJZVUtR?oc=5": "skipped",
+  "https://www.lifeinnorway.net/oslo-airport/": "skipped",
+  "https://spectrum.ieee.org/ieee-150-years-telephone": "skipped",
+  "https://www.lifeinnorway.net/how-much-do-health-services-cost-in-norway/": "skipped",
+  "https://www.lifeinnorway.net/best-restaurants/": "kept",
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxNem4zaGtiQ05XMXFIZGFsMXNPb2NubVNKbXc2YWJvdzNqVjN2Zy03c0htVmRXc2hhejUwajI2SWo3R25DOVJ0NkRhbG51MzRUVnFzN25IR3phRGtMOEdCZ2EwNzZiT3gxTnFLSUNyeWl3ZzhUTmxtNUdQOUxTS1hNcnktYmhCU3FrU0FRZ2pUY2RaTkhLRVdHZ2pHakhleElFVWJ6NGxtc0dSOGdMZzNpWjY3amJRU2M?oc=5": "skipped",
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zUWVELU13aDZuRW00M3ZrMU1UYmVBcjVDVUx5ZW5iNU42NGZ1SzJaV2VXV25lelFFcUxfMTQ4WVZhTC1acVhTelNJZEpNZ1dsNGhBQWREdHVuU19oNDJhNmZKR2dydElsUEk1Z0pldjU2OFV5ZjVhR0JQX1k?oc=5": "skipped",
+  "https://greatergood.berkeley.edu/article/item/can_you_get_happier_and_more_resilient_in_one_month": "kept",
+  "https://hbr.org/2026/12/when-hedging-makes-marketing-language-more-persuasive": "skipped",
+  "https://hbr.org/2026/12/the-10-most-popular-hbr-articles-of-2026": "skipped",
+  "https://spectrum.ieee.org/wheeled-humanoid-robot": "skipped",
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUGZydnRFTWRVLUt2VFQ2NzFIVng3dV9lOV9FY29uQm94am5lM253RGhJQ0duOHJTSzA5TmFWNDd0bWE1R1Zua19WNXppM3pIa0k3cDE2NW5sRnJpdXVPdTFmaEl3bnVvTExUOXl6S2U2eE5GeDU0X2VzeEtRLXFfZ0x1a1k1WlVLekZOSDN2VnBDRnF6UTlmaS1NUE9SRDRXREdEYnAzaDhhc3haR3FCSktpMDg0M2R3WGM1Sg?oc=5": "skipped",
+  "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/": "skipped",
+  "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/": "skipped",
+  "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/": "skipped",
+  "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up": "kept",
+  "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk": "featured",
+  "https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye": "kept",
+  "https://www.lifeinnorway.net/pensions-in-norway/": "kept",
+  "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/": "kept"
+}
