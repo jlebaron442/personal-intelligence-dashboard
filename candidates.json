@@ -9212,7 +9212,8 @@
     "summary": "At the start of a new year, many people\u2014myself included\u2014think about setting goals and making resolutions to guide and motivate the year. To help people work toward their New Year\u2019s aspirations last January, the\u2026",
     "image": "",
     "dateAdded": "2026-12-24",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-28"
   },
   {
     "title": "When Hedging Makes Marketing Language More Persuasive",
@@ -9221,7 +9222,8 @@
     "summary": "Based on an analysis of 4.7 million Amazon reviews.",
     "image": "",
     "dateAdded": "2026-12-24",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-28"
   },
   {
     "title": "The 10 Most Popular HBR Articles of 2026",
@@ -9230,7 +9232,8 @@
     "summary": "A look back at what mattered most to business leaders this year.",
     "image": "",
     "dateAdded": "2026-12-24",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-28"
   },
   {
     "title": "Humanoid Robots Take a Step Back From Legs",
@@ -9239,7 +9242,8 @@
     "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy,\u2026",
     "image": "https://spectrum.ieee.org/media-library/a-large-silver-and-black-robot-with-a-humanoid-upper-torso-and-a-wheeled-base-drives-through-a-modern-industrial-workspace.jpg?id=68933859&width=980",
     "dateAdded": "2026-12-24",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-28"
   },
   {
     "title": "Eko\u2019s New Algorithm Helps Digital Stethoscope Give Insight on Heart Conditions",
@@ -9248,7 +9252,8 @@
     "summary": "",
     "image": "",
     "dateAdded": "2026-12-24",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-28"
   },
   {
     "title": "Spain\u2019s Tech Investment Chief Outlines a Photonics Strategy",
@@ -9257,7 +9262,8 @@
     "summary": "SETT general director Javier Ponce outlined Spain\u2019s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/1Q0A0004-2048x1365-1.jpg",
     "dateAdded": "2026-12-24",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-28"
   },
   {
     "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
@@ -9266,7 +9272,8 @@
     "summary": "Microchip Technology Inc.\u2019s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning \u201cBest MCU/Driver IC of the Year\u201d in both the Taiwan and Asia categories The post\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/DSC_9248.jpg",
     "dateAdded": "2026-12-24",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-28"
   },
   {
     "title": "Siemens Targets Chipmakers\u2019 Homegrown Verification Burden with Breker Deal",
@@ -9275,7 +9282,8 @@
     "summary": "As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products. The post Siemens Targets Chipmakers\u2019 Homegrown Verification\u2026",
     "image": "https://www.eetimes.com/wp-content/uploads/AdobeStock_818391692_Editorial_Use_Only-e1797961443298.jpeg",
     "dateAdded": "2026-12-24",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-28"
   },
   {
     "title": "Gatorville",
@@ -9284,7 +9292,8 @@
     "summary": "As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado\u2019s high desert - by Aeon Video Watch on Aeon",
     "image": "https://images.aeonmedia.co/images/fd976f5f-0e69-44b5-9a1f-59d22e08d81a/gatorville-landscape.jpg?width=1200&quality=75&format=auto",
     "dateAdded": "2026-12-24",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-28"
   },
   {
     "title": "What is a non-foolish risk?",
@@ -9293,7 +9302,8 @@
     "summary": "Everybody weighs up risks, whether trivial or life-changing. Here\u2019s a radically better way to understand what risk is - by Duncan Pritchard Read on Aeon",
     "image": "https://images.aeonmedia.co/images/911607cc-e88d-4daf-b39e-5da431d46957/essay-dynamite.jpg?width=1200&quality=75&format=auto",
     "dateAdded": "2026-12-24",
-    "status": "new"
+    "status": "featured",
+    "decided": "2026-12-28"
   },
   {
     "title": "What does it take to see the world with a skater\u2019s eye?",
@@ -9302,7 +9312,8 @@
     "summary": "The way skateboarders see plazas and handrails reveals how perception is shaped by the body, its environment \u2013 and risk - by Andrei A Buckareff & Brian Glenney Read on Psyche",
     "image": "https://images.aeonmedia.co/images/61f6e828-0d1a-489c-9bf8-fb3db2480ae0/sz-final-gettyimages-1264216288.jpg?top=209&left=0&cropWidth=2736&cropHeight=1539&width=1200&quality=75&format=auto",
     "dateAdded": "2026-12-24",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-28"
   },
   {
     "title": "What Do You Want to Build This Holiday?",
@@ -9311,7 +9322,8 @@
     "summary": "This holiday, hands-on building\u2014from LEGO to Raspberry Pi\u2014keeps AI-era engineering instincts sharp. The post What Do You Want to Build This Holiday? appeared first on EE Times .",
     "image": "https://www.eetimes.com/wp-content/uploads/AdobeStock_2235311070-e1797900222424.jpeg",
     "dateAdded": "2026-12-24",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-28"
   },
   {
     "title": "Pensions in Norway Explained",
@@ -9320,7 +9332,8 @@
     "summary": "The post Pensions in Norway Explained appeared first on Life in Norway .",
     "image": "",
     "dateAdded": "2026-12-24",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-28"
   },
   {
     "title": "ECRI Lands FDA Contract to Track Real-World AI Device Performance",
@@ -9329,7 +9342,8 @@
     "summary": "",
     "image": "",
     "dateAdded": "2026-12-25",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-28"
   },
   {
     "title": "Medical Device Regulations recent news | MDDI",
@@ -9338,7 +9352,8 @@
     "summary": "",
     "image": "",
     "dateAdded": "2026-12-25",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-28"
   },
   {
     "title": "IEEE Commemorates 150 Years of the Telephone",
@@ -9347,7 +9362,8 @@
     "summary": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might\u2026",
     "image": "https://spectrum.ieee.org/media-library/a-replica-of-alexander-graham-bells-liquid-transmitter-which-consists-of-a-funnel-shaped-diaphragm-with-a-needle-at-the-bottom.jpg?id=68992396&width=980",
     "dateAdded": "2026-12-26",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-28"
   },
   {
     "title": "How Much Do Health Services Cost in Norway?",
@@ -9356,7 +9372,8 @@
     "summary": "The post How Much Do Health Services Cost in Norway? appeared first on Life in Norway .",
     "image": "",
     "dateAdded": "2026-12-26",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-28"
   },
   {
     "title": "Norway\u2019s Best Restaurants (Updated for 2027)",
@@ -9365,7 +9382,8 @@
     "summary": "The post Norway\u2019s Best Restaurants (Updated for 2027) appeared first on Life in Norway .",
     "image": "",
     "dateAdded": "2026-12-26",
-    "status": "new"
+    "status": "kept",
+    "decided": "2026-12-28"
   },
   {
     "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
@@ -9374,7 +9392,8 @@
     "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard\u2019s product\u2026",
     "image": "https://spectrum.ieee.org/media-library/abstract-colored-waves-and-translucent-rectangles-on-a-dark-textured-background.png?id=68935925&width=980",
     "dateAdded": "2026-12-27",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-28"
   },
   {
     "title": "MedCrypt Introduces SaaS Platform for Medical Device Security Risk Assessment & Remediation",
@@ -9383,7 +9402,8 @@
     "summary": "",
     "image": "",
     "dateAdded": "2026-12-27",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-28"
   },
   {
     "title": "Hand-Sewn Valves, Single-Source Fibers: The Bottlenecks in Cardiac Manufacturing",
@@ -9392,7 +9412,8 @@
     "summary": "",
     "image": "",
     "dateAdded": "2026-12-27",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-28"
   },
   {
     "title": "Stryker Cuts Full-Year Guidance After Q3 Revenue Miss",
@@ -9401,7 +9422,8 @@
     "summary": "",
     "image": "",
     "dateAdded": "2026-12-27",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-28"
   },
   {
     "title": "IBM Bids Farewell to Watson Health Assets",
@@ -9410,7 +9432,8 @@
     "summary": "",
     "image": "",
     "dateAdded": "2026-12-27",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-28"
   },
   {
     "title": "Vaporized Hydrogen Peroxide Sterilization Gets FDA Established Category A Status",
@@ -9419,7 +9442,8 @@
     "summary": "",
     "image": "",
     "dateAdded": "2026-12-27",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-28"
   },
   {
     "title": "Oslo Airport Gardermoen: A Complete Guide",
@@ -9428,6 +9452,7 @@
     "summary": "The post Oslo Airport Gardermoen: A Complete Guide appeared first on Life in Norway .",
     "image": "",
     "dateAdded": "2026-12-27",
-    "status": "new"
+    "status": "skipped",
+    "decided": "2026-12-28"
   }
 ]
