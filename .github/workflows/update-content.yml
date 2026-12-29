@@ -8,6 +8,10 @@ on:
     paths:
       - decisions.json
 
+concurrency:
+  group: update-content
+  cancel-in-progress: false
+
 jobs:
   test:
     runs-on: ubuntu-latest
