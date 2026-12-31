@@ -3475,7 +3475,9 @@
     "source": "MD+DI",
     "dateAdded": "2026-11-25",
     "status": "skipped",
-    "decided": "2026-11-25"
+    "decided": "2026-11-25",
+    "summary": "",
+    "image": ""
   },
   {
     "title": "Medical Applications of Polycarbonate - Medical Device and Diagnostic industry",
@@ -9777,6 +9779,78 @@
     "summary": "The post Road Tolls in Norway Explained appeared first on Life in Norway .",
     "image": "",
     "dateAdded": "2026-12-30",
+    "status": "new"
+  },
+  {
+    "title": "Joe Hudson: How to Quiet Your Inner Critic Without Losing Your Edge",
+    "url": "https://fs.blog/knowledge-project-podcast/joe-hudson/",
+    "source": "Farnam Street",
+    "summary": "Most high performers believe that if they stop beating themselves up, they will lose their edge. Executive coach Joe Hudson, who has worked with Sam Altman and top leaders at Apple and Google, sees the opposite:\u2026",
+    "image": "",
+    "dateAdded": "2026-12-31",
+    "status": "new"
+  },
+  {
+    "title": "7 Things to Stop Doing in 2027",
+    "url": "https://hbr.org/2026/12/7-things-to-stop-doing-in-2027",
+    "source": "HBR",
+    "summary": "The practices that will hinder your company\u2019s innovation, agility, and growth.",
+    "image": "",
+    "dateAdded": "2026-12-31",
+    "status": "new"
+  },
+  {
+    "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
+    "url": "https://spectrum.ieee.org/computer-science-board-game",
+    "source": "IEEE Spectrum",
+    "summary": "Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared . The family PC would allow only one person to play at a time, though, so Pincus made an offhand wish. ALLAN PINCUS EMPLOYER: Bank of\u2026",
+    "image": "https://spectrum.ieee.org/media-library/man-in-a-black-t-shirt-has-his-hand-on-a-board-game-box.jpg?id=69028595&width=980",
+    "dateAdded": "2026-12-31",
+    "status": "new"
+  },
+  {
+    "title": "Here\u2019s to a Year of Innovating Interestingly",
+    "url": "https://spectrum.ieee.org/weird-times-in-tech",
+    "source": "IEEE Spectrum",
+    "summary": "I\u2019ve been seeing a lot of live comedy lately. By \u201ca lot,\u201d I mean three shows in the last two months, which is more than the sum total in my life up to now. Why comedy? Because these are weird, often troubling times,\u2026",
+    "image": "https://spectrum.ieee.org/media-library/photo-illustration-of-a-glass-of-water-overlaid-with-a-graph-showing-levels-of-optimism-from-2025-to-2027.png?id=68993448&width=980",
+    "dateAdded": "2026-12-31",
+    "status": "new"
+  },
+  {
+    "title": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions",
+    "url": "https://www.eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions/",
+    "source": "EE Times",
+    "summary": "See 2026\u2019s top chip acquisitions as AI infrastructure, photonics, edge AI, and software reshaped semiconductor strategy. The post 2026 in Review: 10 Major Semiconductor and Electronics Acquisitions appeared first on\u2026",
+    "image": "https://www.eetimes.com/wp-content/uploads/semiconductor-acquisitions-2026-e1798745802944.png",
+    "dateAdded": "2026-12-31",
+    "status": "new"
+  },
+  {
+    "title": "2026 in Review: Readers\u2019 Top 10 Articles",
+    "url": "https://www.eetimes.com/2026-in-review-readers-top-10-articles/",
+    "source": "EE Times",
+    "summary": "Explore 2026\u2019s top 10 reader picks, from RISC-V CPUs and AI chips to ROCm, EV motors, chip cooling, and laser ignition. The post 2026 in Review: Readers\u2019 Top 10 Articles appeared first on EE Times .",
+    "image": "https://www.eetimes.com/wp-content/uploads/Feature-image-1200-x-630-1.png",
+    "dateAdded": "2026-12-31",
+    "status": "new"
+  },
+  {
+    "title": "Teradyne Expands in Bengaluru, Targets India\u2019s Chip Testing and Robotics Growth",
+    "url": "https://www.eetimes.com/teradyne-expands-in-bengaluru-targets-india-chip-testing-and-robotics-growth/",
+    "source": "EE Times",
+    "summary": "Teradyne expands Bengaluru test and robotics hubs to tap India\u2019s OSAT, power chip, and advanced packaging growth. The post Teradyne Expands in Bengaluru, Targets India\u2019s Chip Testing and Robotics Growth appeared\u2026",
+    "image": "https://www.eetimes.com/wp-content/uploads/chip-test-Ai-generated-feature-e1798693863667.png",
+    "dateAdded": "2026-12-31",
+    "status": "new"
+  },
+  {
+    "title": "Nordland Line: The Trondheim to Bod\u00f8 Railway",
+    "url": "https://www.lifeinnorway.net/nordland-line/",
+    "source": "Life in Norway",
+    "summary": "The post Nordland Line: The Trondheim to Bod\u00f8 Railway appeared first on Life in Norway .",
+    "image": "",
+    "dateAdded": "2026-12-31",
     "status": "new"
   }
 ]
